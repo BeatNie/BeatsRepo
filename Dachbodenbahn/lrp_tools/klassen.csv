@@ -1,0 +1,3 @@
+# Wagenklasse pro Gleis (gr, kl, kurz, Berg). Fehlende Gleise gelten als gr.
+# Ebene = Collection; Objekt = Name oder Bereich (wie bei ausschluss.csv)
+Ebene;Objekt;Klasse

@@ -1,0 +1,13 @@
+# Gleise ausser Betrieb (bleiben im Netz, werden bei Hüllen und Prüfungen weggelassen)
+# Ebene = Name der Collection, in der das Gleis liegt (leer = alle). Objekt = Name oder Bereich, z. B. 6122.012-6122.030
+Ebene;Objekt;Grund
+L0 Gleis;6122.012-6122.030;ausser Betrieb (innere Ausfahrt Bahnhof)
+L1 Gleis;6122.020-6122.026;ausser Betrieb
+L0+ Gleis;6025.033;ausser Betrieb
+L0+ Gleis;6025.001;ausser Betrieb
+L0+ Gleis;6030.003;ausser Betrieb
+L0+ Gleis;403920.038;ausser Betrieb
+L0+ Gleis;403931.005;ausser Betrieb
+L0+ Gleis;403922.021;ausser Betrieb
+L0+ Gleis;6025.008;ausser Betrieb
+L0+ Gleis;403932.019;ausser Betrieb

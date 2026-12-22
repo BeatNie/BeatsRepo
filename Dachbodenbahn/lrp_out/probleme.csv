@@ -1,0 +1,260 @@
+﻿Art;Gleis A;Gleis B (nächstes Ende);Abstand mm;Winkel °;Höhenunterschied mm;X mm;Y mm;Z mm
+Collection mehrfach im Master verlinkt (Stücke nur einmal gezählt);L0 Gleis Rampe rechts: 56 Stücke, z. B. gerade_170_Prf.003;L0 Gleis Rampe rechts: z. B. gerade_170_Prf.003;56;0;0;2750.3;-1092.0;468.0
+Flexgleis-Lücke (kollinear);L0 Gleis|6179.001;L0 Gleis|gerade_045_Prf.002;10.0;0.0;0.0;2423.2;-932.8;540.0
+Flexgleis-Lücke (kollinear);L0 Gleis|6179.001;L0 Gleis|gerade_045_Prf.002;10.0;0.4;0.0;2423.2;-932.8;540.0
+Flexgleis-Lücke (kollinear);L0 Gleis|6178.002;L0 Gleis|gerade_008_Prf.011;10.0;0.0;0.0;-2380.8;1224.5;533.0
+Flexgleis-Lücke (kollinear);L0 Gleis|6178.002;L0 Gleis|gerade_008_Prf.011;10.0;0.4;0.0;-2380.8;1224.5;533.0
+Flexgleis-Lücke (kollinear);L0 Gleis|6138.048;L0 Gleis|gerade_020_Prf.015;10.0;0.3;0.0;-456.3;249.1;517.0
+Flexgleis-Lücke (kollinear);L2 Gleis|276.5 cm;L2 Gleis|403929.001;11.6;0.9;0.0;3040.0;-737.9;228.5
+Flexgleis-Lücke (kollinear);L1 Gleis|gerade_008_Prf.006;L1 Gleis|6079.002;13.2;0.7;0.3;254.6;-1131.4;430.2
+Flexgleis-Lücke (kollinear);L0 Gleis|gerade_020_Prf.012;L0 Gleis|6177.004;13.5;1.1;0.0;-3061.4;-467.9;541.0
+Flexgleis-Lücke (kollinear);L0 Gleis|gerade_020_Prf.012;L0 Gleis|block R1100 1\U+00b0 Prf.002;15.3;0.6;0.0;-3061.4;-467.9;541.0
+Flexgleis-Lücke (kollinear);L3c_Gleis|gerade_066_alt.003;L3c_Gleis|gerade_077_alt.016;16.7;0.7;0.5;-602.2;-1092.7;15.3
+Flexgleis-Lücke (kollinear);L0 Gleis|6178.002;L0 Gleis|gerade_008_Prf.011;18.0;0.0;0.0;-2380.8;1224.5;533.0
+Flexgleis-Lücke (kollinear);L0 Gleis|gerade_050_Prf.001;L0 Gleis|block R647 03\U+fffd Prf.001;19.2;1.1;0.0;-1481.4;325.1;525.0
+Flexgleis-Lücke (kollinear);L0 Gleis|6172.006;L0 Gleis|gerade_032_Prf.006;19.2;1.0;0.0;-2415.2;92.7;525.0
+Flexgleis-Lücke (kollinear);L0 Gleis|6172.006;L0 Gleis|gerade_032_Prf.006;19.2;0.7;0.0;-2415.2;92.7;525.0
+Flexgleis-Lücke (kollinear);L1 Gleis|gerade_060_Prf;L1 Gleis|gerade_027_Prf;19.2;1.0;0.3;2769.3;-1184.2;394.4
+Flexgleis-Lücke (kollinear);L0 Gleis|gerade_140_Prf;L0 Gleis|6138.020;20.2;0.3;0.0;2846.3;-1007.8;540.0
+Flexgleis-Lücke (kollinear);L1 Gleis|gerade_008_Prf.006;L1 Gleis|6079.002;21.2;0.6;0.4;262.5;-1132.6;430.1
+Flexgleis-Lücke (kollinear);L0+ Gleis|282 cm.002;L0+ Gleis|403921.055;22.2;0.0;0.7;-464.1;-865.9;761.9
+Flexgleis-Lücke (kollinear);L1 Gleis|gerade_091_prf.003;L1 Gleis|block R1250 3\U+00b0 Prf.007;22.7;0.4;0.3;-2332.5;-44.6;441.0
+Flexgleis-Lücke (kollinear);L2 Gleis|403920;L2 Gleis|gerade_077_alt;24.8;1.2;0.4;3412.0;1205.0;260.5
+Flexgleis-Lücke (kollinear);L2 Gleis|block R1000 1.5\U+fffd alt.012;L2 Gleis|gerade_077_alt;26.1;1.3;0.3;3284.1;1202.8;258.9
+Flexgleis-Lücke (kollinear);L2 Gleis|gerade_093_alt;L2 Gleis|block R1000 1.5\U+fffd alt.005;26.1;1.1;0.0;-1000.5;1288.7;381.0
+Flexgleis-Lücke (kollinear);L3b_Gleis|gerade_050_alt.022;L3b_Gleis|block R1000 1.5\U+fffd alt.121;26.3;1.2;0.4;-663.7;-1145.3;18.0
+Flexgleis-Lücke (kollinear);L1 Gleis|6122.022;L1 Gleis|gerade_040_Prf.002;28.6;0.3;0.0;3922.1;409.6;379.0
+Flexgleis-Lücke (kollinear);L3c_Gleis|Roco 42377.003;L3c_Gleis|gerade_030_alt;30.2;0.5;0.0;205.1;-1408.9;16.0
+Flexgleis-Lücke (kollinear);L0 Gleis|gerade_020_Prf.012;L0 Gleis|block R1100 1\U+00b0 Prf.002;33.5;1.0;0.1;-3062.4;-487.9;540.9
+Flexgleis-Lücke (kollinear);L0 Gleis|block R647 06\U+fffd Prf;L0 Gleis|gerade_008_Prf.006;34.4;1.2;0.0;3271.7;-230.7;540.0
+Flexgleis-Lücke (kollinear);L1 Gleis|6162.002;L1 Gleis|gerade_032_Prf;40.0;0.0;0.0;3899.9;339.5;379.0
+Flexgleis-Lücke (kollinear);L3c_Gleis|6072.003;L3c_Gleis|6003.020;40.0;1.3;0.5;3430.9;1196.3;84.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis|block R647 09\U+fffd Prf;L0 Gleis|6122.003;10.6;0.8;0.0;3085.8;563.4;540.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis|6122.003;L0 Gleis|block R647 09\U+fffd Prf;10.6;0.8;0.0;3090.6;572.8;540.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L3b_Gleis|6074a.008;L3c_Gleis|6072.003;11.0;0.3;0.0;3563.9;1214.9;84.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L3c_Gleis|6001.477;L3c_Gleis|6001.086;11.3;0.1;0.8;-1308.3;-1255.9;7.9
+Verdacht 10-45 mm (Richtung und Höhe passen);L3c_Gleis|6001.086;L3c_Gleis|6001.477;11.3;0.1;0.8;-1297.1;-1256.2;8.7
+Verdacht 10-45 mm (Richtung und Höhe passen);L1 Gleis|6173;L1 Gleis|6079.002;11.4;1.0;0.5;240.3;-1100.5;430.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L1 Gleis|6079.002;L1 Gleis|6173;11.4;1.0;0.5;251.3;-1103.1;430.5
+Verdacht 10-45 mm (Richtung und Höhe passen);L3c_Gleis|403927.002;L3c_Gleis|6073.014;12.5;1.8;0.0;-910.4;132.3;4.5
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis Rampe rechts|block R1000 5\U+fffd Prf.006;L1 Gleis|6173;14.4;1.5;0.4;453.5;-1078.2;430.4
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis|block R1250 3\U+00b0 Prf.002;L0 Gleis|block R647 10.5\U+fffd Prf.005;16.4;2.1;0.1;-810.1;-132.3;575.1
+Verdacht 10-45 mm (Richtung und Höhe passen);L1 Gleis|6125.019;L1 Gleis|block R647 10.5\U+fffd Prf.001;17.0;0.4;0.0;772.0;285.9;481.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L1 Gleis|block R647 10.5\U+fffd Prf.001;L1 Gleis|6125.019;17.0;0.4;0.0;789.0;286.2;481.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L3c_Gleis|block R535 9\U+fffd alt;L3c_Gleis|6001.451;17.9;0.6;0.1;-701.7;-1308.4;13.9
+Verdacht 10-45 mm (Richtung und Höhe passen);L3c_Gleis|6001.451;L3c_Gleis|block R535 9\U+fffd alt;17.9;0.6;0.1;-683.8;-1308.2;13.8
+Verdacht 10-45 mm (Richtung und Höhe passen);L1 Gleis|block R1250 3\U+00b0 Prf.010;L1 Gleis|6138.052;18.0;0.2;0.0;-1051.5;1203.9;516.6
+Verdacht 10-45 mm (Richtung und Höhe passen);L1 Gleis|6138.052;L1 Gleis|block R1250 3\U+00b0 Prf.010;18.0;0.2;0.0;-1033.5;1205.2;516.6
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis|6138.043;L0 Gleis|block R1250 3\U+00b0 Prf.006;18.0;0.0;0.0;-795.5;-32.0;525.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis|block R1250 3\U+00b0 Prf.006;L0 Gleis|6138.043;18.0;0.0;0.0;-777.5;-31.9;525.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L3b_Gleis|403911.102;L3b_Gleis|403920.136;18.0;0.6;0.3;46.7;263.0;92.6
+Verdacht 10-45 mm (Richtung und Höhe passen);L3b_Gleis|403920.136;L3b_Gleis|403911.102;18.0;0.6;0.3;57.6;277.3;92.3
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis|block R1250 3\U+00b0 Prf.004;L0 Gleis|block R1250 3\U+00b0 Prf.005;20.1;0.4;0.0;-1463.4;252.4;525.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis|block R1250 3\U+00b0 Prf.005;L0 Gleis|block R1250 3\U+00b0 Prf.004;20.1;0.4;0.0;-1444.1;247.0;525.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis|block R647 06\U+fffd Prf.002;L0 Gleis|block R1250 3\U+00b0 Prf;21.5;0.1;0.0;3957.3;481.3;540.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis|block R1250 3\U+00b0 Prf;L0 Gleis|block R647 06\U+fffd Prf.002;21.5;0.1;0.0;3955.6;502.7;540.0
+Verdacht 10-45 mm (Richtung und Höhe passen);L1 Gleis|block R1250 3\U+00b0 Prf.005;L1 Gleis|6101.034;21.7;0.6;0.1;-730.1;-88.5;497.7
+Verdacht 10-45 mm (Richtung und Höhe passen);L1 Gleis|6101.034;L1 Gleis|block R1250 3\U+00b0 Prf.005;21.7;0.6;0.1;-708.5;-89.6;497.6
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis|block R1250 3\U+00b0 Prf.008;L0 Gleis|6102.012;21.8;1.0;0.8;-2387.2;1167.6;534.7
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis|6102.012;L0 Gleis|block R1250 3\U+00b0 Prf.008;21.8;1.0;0.8;-2365.4;1167.8;533.9
+Verdacht 10-45 mm (Richtung und Höhe passen);L1 Gleis|6138.080;L1 Gleis|block R1250 3\U+00b0 Prf.005;21.8;1.2;0.5;-664.7;-91.6;497.2
+Verdacht 10-45 mm (Richtung und Höhe passen);L1 Gleis|block R1250 3\U+00b0 Prf.005;L1 Gleis|6138.080;21.8;1.2;0.5;-643.0;-91.8;496.7
+Verdacht 10-45 mm (Richtung und Höhe passen);L0 Gleis|block R1100 2\U+fffd Prf.022;L0 Gleis|block R1250 3\U+00b0 Prf.002;22.0;0.3;0.2;-832.0;-132.9;574.9
+Verdacht 10-45 mm (Richtung und Höhe passen);L3c_Gleis|block R647 06\U+fffd alt.004;L3c_Gleis|403920.585;22.3;0.3;0.1;-700.6;-1256.2;13.2
+Verdacht 10-45 mm (Richtung und Höhe passen);L3c_Gleis|403920.585;L3c_Gleis|block R647 06\U+fffd alt.004;22.3;0.3;0.1;-678.3;-1255.9;13.2
+Versatz 1.5-10 mm;L0 Gleis|gerade_170_Prf.001;L0 Gleis|gerade_008_Prf.010;1.5;0.0;0.0;-273.9;182.5;523.4
+Versatz 1.5-10 mm;L3a_Gleis|403911.062;L3a_Gleis|6030.010;1.5;1.2;1.5;3311.8;-1179.4;127.5
+Versatz 1.5-10 mm;L3c_Gleis|403927.017;L3c_Gleis|6073.034;1.5;0.0;0.0;-1004.7;254.2;4.5
+Versatz 1.5-10 mm;L0 Gleis|6103.012;L0 Gleis|6101.100;1.6;0.0;0.0;-181.1;-988.2;540.0
+Versatz 1.5-10 mm;L0 Gleis|gerade_066_Prf.006;L0 Gleis|6122.028;1.6;0.3;0.0;-2634.0;-884.2;540.0
+Versatz 1.5-10 mm;L0 Gleis|403920.054;L0 Gleis|6131.035;1.6;0.5;0.0;673.1;1184.3;591.5
+Versatz 1.5-10 mm;L1 Gleis|403911.002;L1 Gleis|6004.002;1.6;0.6;0.1;3871.3;697.6;383.5
+Versatz 1.5-10 mm;L2 Gleis|6030.013;L2 Gleis|6004.005;1.6;0.5;0.0;-588.9;-127.5;381.0
+Versatz 1.5-10 mm;L0 Gleis|block R1250 3\U+00b0 Prf.006;L0 Gleis|6101.104;1.7;0.4;0.0;-865.8;-28.5;525.0
+Versatz 1.5-10 mm;L0+ Gleis|6120.015;L0+ Gleis|6133.038;1.7;0.6;0.3;-2822.3;1064.5;707.3
+Versatz 1.5-10 mm;L0+ Gleis|403051.004;L0+ Gleis|6001.015;1.7;0.1;0.0;-2992.8;392.4;713.0
+Versatz 1.5-10 mm;L0+ Gleis|403051.004;L0+ Gleis|6001.015;1.7;0.4;0.0;-2992.8;392.4;713.0
+Versatz 1.5-10 mm;L0+ Gleis|6030.013;L0+ Gleis|gerade_077_alt;1.7;0.6;0.4;3614.1;-800.2;857.5
+Versatz 1.5-10 mm;L1 Gleis|6122.022;L1 Gleis|gerade_032_Prf;1.7;0.3;0.0;3922.1;409.6;379.0
+Versatz 1.5-10 mm;L3b_Gleis|403920.012;L3b_Gleis|6032.012;1.7;0.7;0.1;-2551.1;280.3;87.1
+Versatz 1.5-10 mm;L3b_Gleis|403911.075;L3b_Gleis|6003.007;1.7;0.6;0.1;-2806.6;80.7;81.8
+Versatz 1.5-10 mm;L3c_Gleis|403911.152;L3c_Gleis|403911.179;1.7;1.1;1.7;3949.8;-168.3;40.9
+Versatz 1.5-10 mm;L3c_Gleis|block R647 03.5\U+00b0 alt.005;L3c_Gleis|6031.004;1.7;0.6;0.0;-1302.9;351.1;4.5
+Versatz 1.5-10 mm;L0 Gleis|block R1000 4\U+fffd Prf.011;L0 Gleis|gerade_055_Prf.003;1.8;0.1;0.0;-874.7;76.0;523.3
+Versatz 1.5-10 mm;L1 Gleis|6122 u.003;L1 Gleis|6120.008;1.8;1.9;1.8;3502.0;-358.9;423.1
+Versatz 1.5-10 mm;L1 Gleis|6101.009;L1 Gleis|403911.010;1.8;0.7;0.1;3631.5;-1184.1;381.5
+Versatz 1.5-10 mm;L1 Gleis|gerade_055_Prf;L1 Gleis|block R1100 2\U+fffd Prf.001;1.8;0.3;0.0;-962.7;-71.0;503.3
+Versatz 1.5-10 mm;L1 Gleis|403932;L1 Gleis|gerade_050_alt;1.8;0.2;0.0;3326.6;344.8;479.8
+Versatz 1.5-10 mm;L1 Gleis|6004.002;L1 Gleis|6102.008;1.8;0.4;0.0;3871.5;656.0;383.0
+Versatz 1.5-10 mm;L3b_Gleis|403911.028;L3b_Gleis|403922.024;1.8;0.7;0.0;-1863.5;1239.1;100.0
+Versatz 1.5-10 mm;L3b_Gleis|6030.087;L3b_Gleis|6030.063;1.8;1.1;0.0;-1373.4;734.3;94.5
+Versatz 1.5-10 mm;L3c_Gleis|6001.029;L3c_Gleis|403911.074;1.8;1.1;0.0;-3009.2;-805.2;4.5
+Versatz 1.5-10 mm;L0 Gleis|gerade_008_Prf.007;L0 Gleis|gerade_152_Prf;1.9;0.0;0.0;-607.7;1140.4;515.0
+Versatz 1.5-10 mm;L0+ Gleis|403921.015;L0+ Gleis|403932.011;1.9;0.2;0.0;-2993.7;669.9;713.0
+Versatz 1.5-10 mm;L0+ Gleis|403922.012;L0+ Gleis|403920.025;1.9;0.6;0.3;-3064.8;391.7;713.7
+Versatz 1.5-10 mm;L2 Gleis|gerade_042_alt;L2 Gleis|block R647 03.5\U+00b0 alt.003;1.9;0.6;0.0;-94.3;265.2;381.0
+Versatz 1.5-10 mm;L0 Gleis|6111.010;L0 Gleis|6172.009;2.0;0.7;0.2;-3087.5;694.4;527.8
+Versatz 1.5-10 mm;L0 Gleis|6111.010;L0 Gleis|6172.009;2.0;0.8;0.2;-3087.5;694.4;527.8
+Versatz 1.5-10 mm;L0 Gleis|gerade_040_Prf.007;L0 Gleis|block R1250 3\U+00b0 Prf.009;2.0;0.3;0.0;-891.7;627.8;525.0
+Versatz 1.5-10 mm;L0 Gleis|6101.206;L0 Gleis|gerade_060_Prf.001;2.0;0.0;0.0;-2201.9;-86.8;550.0
+Versatz 1.5-10 mm;L0 Gleis|block R2000 2\U+00b0 Prf.013;L0 Gleis|gerade_020_Prf.006;2.0;0.0;0.0;-555.0;1143.8;602.0
+Versatz 1.5-10 mm;L0 Gleis|gerade_020_Prf.006;L0 Gleis|6138.067;2.0;0.3;2.0;-576.9;1142.1;602.0
+Versatz 1.5-10 mm;L0 Gleis|block R1250 4\U+00b0 Prf.010;L0 Gleis|gerade_008_Prf.001;2.0;0.7;0.3;-415.8;11.7;581.1
+Versatz 1.5-10 mm;L0+ Gleis|6030.009;L0+ Gleis|6025.028;2.0;1.1;0.0;-2933.7;-704.2;714.0
+Versatz 1.5-10 mm;L1 Gleis|6001.003;L1 Gleis|6102.011;2.0;0.4;0.2;-1734.2;1196.3;388.0
+Versatz 1.5-10 mm;L1 Gleis|6102.001;L1 Gleis|6133.003;2.0;0.4;0.0;3213.0;-217.0;419.5
+Versatz 1.5-10 mm;L1 Gleis|6110.001;L1 Gleis|6003.002;2.0;0.5;0.0;3582.5;1253.9;347.0
+Versatz 1.5-10 mm;L1 Gleis|6101.004;L1 Gleis|gerade_060_Prf;2.0;0.0;0.0;2831.3;-1184.1;393.6
+Versatz 1.5-10 mm;L2 Gleis|gerade_020_alt.003;L2 Gleis|403930.007;2.0;0.7;0.0;-761.4;593.6;396.5
+Versatz 1.5-10 mm;L3b_Gleis|403923.016;L3b_Gleis|block R647 06\U+00b0 alt.009;2.0;0.9;0.3;78.3;-1440.9;17.2
+Versatz 1.5-10 mm;L3c_Gleis|403927.004;L3c_Gleis|gerade_042_alt;2.0;0.0;0.0;2021.4;-755.6;16.0
+Versatz 1.5-10 mm;L0 Gleis|gerade_045_Prf;L0 Gleis|6102.007;2.1;0.0;0.0;1985.4;-831.2;540.0
+Versatz 1.5-10 mm;L0 Gleis|6101.204;L0 Gleis|gerade_077_Prf.002;2.1;0.0;0.0;-2205.1;-137.0;550.4
+Versatz 1.5-10 mm;L1 Gleis|6030.024;L1 Gleis|6001.003;2.1;0.7;0.2;-1546.0;1280.1;384.0
+Versatz 1.5-10 mm;L3b_Gleis|6033.032;L3b_Gleis|403927.048;2.1;0.1;0.0;-523.2;-1415.1;29.4
+Versatz 1.5-10 mm;L3c_Gleis|403930.059;L3c_Gleis|403920.547;2.1;0.7;0.0;3195.4;-346.8;9.0
+Versatz 1.5-10 mm;L3c_Gleis|block R535 9\U+fffd alt.005;L3c_Gleis|gerade_050_alt.027;2.1;0.3;1.1;3380.2;-1231.8;18.5
+Versatz 1.5-10 mm;L0 Gleis|gerade_066_Prf.005;L0 Gleis|6133.028;2.2;0.4;0.5;-297.7;230.9;523.4
+Versatz 1.5-10 mm;L0+ Gleis|6001;L0+ Gleis|403050.002;2.2;0.5;0.0;3996.4;-99.3;864.0
+Versatz 1.5-10 mm;L0+ Gleis|6001;L0+ Gleis|403050.002;2.2;0.8;0.0;3996.4;-99.3;864.0
+Versatz 1.5-10 mm;L3b_Gleis|gerade_042_alt.015;L3b_Gleis|block R1000 1.5\U+fffd alt.132;2.2;0.1;0.1;-2373.7;-1383.5;69.4
+Versatz 1.5-10 mm;L3b_Gleis|403911.063;L3b_Gleis|403921.016;2.3;0.5;0.1;3636.0;-1236.2;122.2
+Versatz 1.5-10 mm;L0 Gleis|block R1100 1.5\U+fffd Prf.001;L0 Gleis|gerade_140_Prf.004;2.4;0.3;0.4;-863.5;-183.8;573.0
+Versatz 1.5-10 mm;L0 Gleis|6138.005;L0 Gleis|gerade_020_Prf.004;2.5;1.3;0.0;3134.1;-45.3;540.0
+Versatz 1.5-10 mm;L1 Gleis|6125.004;L1 Gleis|6125 u.002;2.5;1.5;2.5;3132.8;-568.4;422.7
+Versatz 1.5-10 mm;L3a_Gleis|403920.099;L3a_Gleis|403911.067;2.5;0.7;0.2;4053.8;780.1;186.0
+Versatz 1.5-10 mm;L3b_Gleis|403932.009;L3b_Gleis|6001.030;2.5;0.2;0.3;-2949.2;-151.6;70.8
+Versatz 1.5-10 mm;L2 Gleis|403921.006;L2 Gleis|403929.004;2.6;0.9;0.0;141.4;495.4;396.5
+Versatz 1.5-10 mm;L3b_Gleis|403920.555;L3b_Gleis|403920.105;2.7;0.2;0.1;-2886.7;-398.4;72.1
+Versatz 1.5-10 mm;L1 Gleis|gerade_077_Prf.001;L1 Gleis|6103.001;2.8;0.0;0.5;-3014.4;-169.6;433.7
+Versatz 1.5-10 mm;L3c_Gleis|403922.096;L3c_Gleis|block R415 7\U+fffd alt.003;2.8;0.4;0.0;-1090.9;235.9;4.5
+Versatz 1.5-10 mm;L3c_Gleis|403920.652;L3c_Gleis|403922.100;2.8;0.2;0.0;-1209.9;-903.2;10.0
+Versatz 1.5-10 mm;L0 Gleis|block R788 6\U+fffd Prf;L0 Gleis|block R788 6\U+fffd Prf.002;2.9;0.0;0.0;2012.3;-763.1;540.0
+Versatz 1.5-10 mm;L1 Gleis|block R1100 1.5\U+00b0 Prf;L1 Gleis|gerade_050_Prf.002;2.9;0.1;0.0;3690.5;6.0;431.7
+Versatz 1.5-10 mm;L1 Gleis|gerade_045_Prf.006;L1 Gleis|6138.002;3.0;0.8;0.2;-1602.5;946.8;513.7
+Versatz 1.5-10 mm;L0 Gleis|block R420 12\U+fffd Prf;L0 Gleis|gerade_008_Prf.005;3.1;0.4;0.0;2517.9;-985.2;540.0
+Versatz 1.5-10 mm;L0 Gleis|6133.021;L0 Gleis|gerade_152_Prf.002;3.1;0.3;0.0;-971.7;998.5;514.0
+Versatz 1.5-10 mm;L1 Gleis|6001.002;L1 Gleis|6110.004;3.1;0.1;0.1;3341.7;1191.1;365.0
+Versatz 1.5-10 mm;L3c_Gleis|6030.378;L3c_Gleis|403911.178;3.1;1.1;0.0;-2586.1;-433.9;4.5
+Versatz 1.5-10 mm;L1 Gleis|6072.001;L1 Gleis|403920.001;3.2;2.5;3.0;-3009.4;442.6;432.5
+Versatz 1.5-10 mm;L1 Gleis|6072.001;L1 Gleis|403920.001;3.2;1.0;3.0;-3009.4;442.6;432.5
+Versatz 1.5-10 mm;L1 Gleis|403920.034;L1 Gleis|403920.001;3.2;0.2;3.2;-3007.7;645.5;429.5
+Versatz 1.5-10 mm;L1 Gleis|gerade_077_Prf.008;L1 Gleis|6101.019;3.2;0.0;0.1;-1628.1;-108.4;452.8
+Versatz 1.5-10 mm;L1 Gleis|403920.042;L1 Gleis|403922.002;3.2;0.2;0.1;4058.6;-321.9;371.5
+Versatz 1.5-10 mm;L1 Gleis|403920.007;L1 Gleis|403922.002;3.3;0.3;0.4;4058.6;-321.9;372.0
+Versatz 1.5-10 mm;L0 Gleis|6171.002;L0 Gleis|gerade_066_Prf.006;3.4;0.3;0.0;-2578.0;-892.9;540.0
+Versatz 1.5-10 mm;L3c_Gleis|403920.613;L3c_Gleis|6001.192;3.4;0.0;1.5;-2216.4;-1093.7;6.0
+Versatz 1.5-10 mm;L1 Gleis|6125.002;L1 Gleis|6110.003;3.7;0.7;0.5;2919.6;1021.0;355.0
+Versatz 1.5-10 mm;L0 Gleis|6102.008;L0 Gleis|block R1100 2\U+fffd Prf.010;3.9;0.1;0.0;3284.1;-271.2;540.0
+Versatz 1.5-10 mm;L0 Gleis|block R1000 4\U+fffd Prf.016;L0 Gleis|gerade_020_Prf.018;3.9;0.1;0.1;-2085.5;324.0;569.9
+Versatz 1.5-10 mm;L3b_Gleis|gerade_030_alt.007;L3b_Gleis|block R1000 1.5\U+fffd alt.122;3.9;0.1;0.1;-616.5;-1197.2;18.9
+Versatz 1.5-10 mm;L0 Gleis|gerade_008_Prf.002;L0 Gleis|block R1000 4\U+fffd Prf.002;4.0;0.1;0.0;3241.9;-367.1;540.0
+Versatz 1.5-10 mm;L0 Gleis|block R1000 4\U+fffd Prf.002;L0 Gleis|6175.002;4.0;0.1;0.0;3243.2;-370.9;540.0
+Versatz 1.5-10 mm;L0 Gleis|block R1000 4\U+fffd Prf.002;L0 Gleis|6175.002;4.0;0.5;0.0;3243.2;-370.9;540.0
+Versatz 1.5-10 mm;L0 Gleis|6101.038;L0 Gleis|gerade_008_Prf.025;4.0;0.0;0.1;-382.5;-27.8;580.8
+Versatz 1.5-10 mm;L0 Gleis|gerade_008_Prf.001;L0 Gleis|6101.044;4.0;0.0;0.0;-411.0;15.4;581.5
+Versatz 1.5-10 mm;L0+ Gleis|403920.024;L0+ Gleis|6101.124;4.0;0.1;0.2;413.7;1053.6;607.0
+Versatz 1.5-10 mm;L1 Gleis|6127 u;L1 Gleis|6125 u.002;4.0;1.1;4.0;2922.8;-721.0;425.7
+Versatz 1.5-10 mm;L3a_Gleis|6030.003;L3a_Gleis|block R647 03.5\U+00b0 alt.002;4.0;0.2;0.4;3104.0;-819.7;131.4
+Versatz 1.5-10 mm;L3c_Gleis|403920.181;L3c_Gleis|6030.084;4.0;0.6;0.0;-1688.2;397.0;4.5
+Versatz 1.5-10 mm;L0 Gleis|gerade_008_Prf.006;L0 Gleis|block R1100 2\U+fffd Prf.010;4.1;0.1;0.0;3281.7;-263.6;540.0
+Versatz 1.5-10 mm;L0+ Gleis|403930.012;L0+ Gleis|gerade_020_alt.002;4.2;0.7;0.0;2689.5;1015.7;864.0
+Versatz 1.5-10 mm;L3c_Gleis|6073.014;L3c_Gleis|403920.071;4.3;0.0;0.0;-1043.1;207.7;4.5
+Versatz 1.5-10 mm;L3c_Gleis|6073.034;L3c_Gleis|6004.014;4.3;1.3;0.0;-1149.7;336.2;4.5
+Versatz 1.5-10 mm;L3c_Gleis|6073.034;L3c_Gleis|6004.014;4.3;0.5;0.0;-1149.7;336.2;4.5
+Versatz 1.5-10 mm;L3b_Gleis|6030.096;L3b_Gleis|6032.027;4.4;0.9;0.0;-955.3;1421.8;80.0
+Versatz 1.5-10 mm;L1 Gleis|gerade_131_alt.002;L1 Gleis|403931.001;4.6;1.2;0.0;-62.1;-945.9;429.0
+Versatz 1.5-10 mm;L1 Gleis|6033.003;L1 Gleis|241 cm;4.6;0.1;0.0;-220.4;-913.0;429.0
+Versatz 1.5-10 mm;L0 Gleis|block R647 12\U+fffd Prf;L0 Gleis|block R1100 1\U+00b0 Prf.002;4.8;0.4;0.1;-3062.4;-488.0;540.9
+Versatz 1.5-10 mm;L0 Gleis|block R420 12\U+fffd Prf;L0 Gleis|6102.006;4.9;0.4;0.0;2517.9;-985.2;540.0
+Versatz 1.5-10 mm;L1 Gleis|gerade_027_Prf.004;L1 Gleis|6072.001;4.9;0.4;0.0;-3009.9;272.7;432.5
+Versatz 1.5-10 mm;L1 Gleis|block R1250 3\U+00b0 Prf.010;L1 Gleis|6101.193;4.9;0.2;0.2;-963.2;1206.7;515.5
+Versatz 1.5-10 mm;L2 Gleis|block R431 3\U+fffd alt.001;L2 Gleis|gerade_020_alt.005;4.9;0.4;0.0;-10.3;328.6;381.0
+Versatz 1.5-10 mm;L0 Gleis|6175.001;L0 Gleis|gerade_040_Prf.008;5.0;0.0;0.0;-761.6;1015.5;514.0
+Versatz 1.5-10 mm;L0 Gleis|6175.001;L0 Gleis|gerade_040_Prf.008;5.0;0.7;0.0;-761.6;1015.5;514.0
+Versatz 1.5-10 mm;L0 Gleis|gerade_040_Prf.002;L0 Gleis|6111.016;5.0;0.0;0.0;-2100.4;89.9;525.0
+Versatz 1.5-10 mm;L0 Gleis|gerade_040_Prf.005;L0 Gleis|6111.019;5.0;0.1;0.0;-1925.5;151.3;525.0
+Versatz 1.5-10 mm;L1 Gleis|gerade_040_Prf.004;L1 Gleis|block R2000 2\U+00b0 Prf.001;5.0;0.0;0.1;-2422.8;-18.2;535.2
+Versatz 1.5-10 mm;L1 Gleis|gerade_040_Prf.002;L1 Gleis|gerade_032_Prf;5.0;0.0;0.0;3913.8;382.3;379.0
+Versatz 1.5-10 mm;L3c_Gleis|403923;L3c_Gleis|6001.017;5.0;0.0;0.0;-905.6;262.1;4.5
+Versatz 1.5-10 mm;L0 Gleis|block R1100 2\U+fffd Prf.003;L0 Gleis|gerade_040_Prf;5.1;0.1;0.0;2977.1;206.6;540.0
+Versatz 1.5-10 mm;L1 Gleis|6122.012;L1 Gleis|241 cm;5.1;0.5;0.0;-2640.1;-913.4;429.0
+Versatz 1.5-10 mm;L1 Gleis|6122.012;L1 Gleis|241 cm;5.1;0.5;0.0;-2640.1;-913.4;429.0
+Versatz 1.5-10 mm;L2 Gleis|gerade_170_alt;L2 Gleis|6032.008;5.1;0.2;0.0;-103.6;183.9;381.0
+Versatz 1.5-10 mm;L2 Gleis|gerade_066_alt;L2 Gleis|block R647 02.5\U+fffd alt.002;5.4;0.1;0.1;-644.1;1179.1;385.2
+Versatz 1.5-10 mm;L2 Gleis|block R647 06\U+00b0 alt;L2 Gleis|block R647 02.5\U+fffd alt;5.6;0.3;0.0;-1049.1;1343.9;381.0
+Versatz 1.5-10 mm;L0 Gleis|6138.018;L0 Gleis|gerade_170_Prf;5.8;0.3;0.0;3429.6;-1046.0;540.0
+Versatz 1.5-10 mm;L0 Gleis|gerade_020_Prf.010;L0 Gleis|block R1000 5\U+fffd Prf.008;5.9;0.2;0.0;-2367.7;-1000.4;540.0
+Versatz 1.5-10 mm;L1 Gleis|gerade_077_Prf.005;L1 Gleis|6133.009;6.1;0.4;0.2;-1525.9;897.6;457.5
+Versatz 1.5-10 mm;L0 Gleis|6102.010;L0 Gleis|block R647 10.5\U+fffd Prf;6.3;0.8;0.0;3268.2;150.5;540.0
+Versatz 1.5-10 mm;L0 Gleis|block R1000 4\U+fffd Prf.006;L0 Gleis|6127.044;6.3;0.9;0.1;-3002.8;-509.8;541.5
+Versatz 1.5-10 mm;L0 Gleis|6138.060;L0 Gleis|block R647 10.5\U+fffd Prf.001;6.4;1.2;0.6;-678.8;-170.2;576.3
+Versatz 1.5-10 mm;L0 Gleis|6138.061;L0 Gleis|block R647 10.5\U+fffd Prf.005;6.4;1.2;1.0;-676.5;-114.5;577.1
+Versatz 1.5-10 mm;L0 Gleis|6125.001;L0 Gleis|6110.002;6.6;0.7;0.0;3902.9;-628.1;540.0
+Versatz 1.5-10 mm;L0+ Gleis|6030.035;L0+ Gleis|6025.001;7.0;1.5;7.0;3891.6;-794.2;857.0
+Versatz 1.5-10 mm;L0+ Gleis|6025.032;L0+ Gleis|6030.003;7.0;1.5;7.0;3891.6;-794.2;857.0
+Versatz 1.5-10 mm;L0+ Gleis|6025.032;L0+ Gleis|6025.033;7.0;1.1;7.0;4022.3;-663.5;857.0
+Versatz 1.5-10 mm;L1 Gleis|gerade_070_alt.001;L1 Gleis|block R1000 1.5\U+fffd alt.004;7.0;0.1;0.1;-1692.4;1145.6;402.0
+Versatz 1.5-10 mm;L1 Gleis|gerade_045_Prf.004;L1 Gleis|6110.002;7.0;0.5;0.1;-2019.2;597.8;467.1
+Versatz 1.5-10 mm;L2 Gleis|gerade_093_alt;L2 Gleis|403922.004;7.0;0.0;0.0;-898.5;1290.5;381.0
+Versatz 1.5-10 mm;L2 Gleis|gerade_070_alt;L2 Gleis|block R647 03.5\U+00b0 alt.005;7.0;0.1;0.0;-754.7;645.7;396.5
+Versatz 1.5-10 mm;L1 Gleis|gerade_020_Prf.001;L1 Gleis|block R1000 5\U+fffd Prf.004;7.1;0.2;0.0;484.7;340.3;481.0
+Versatz 1.5-10 mm;L0+ Gleis|6030.035;L0+ Gleis|403920.038;7.2;0.9;7.0;3684.1;-849.8;853.0
+Versatz 1.5-10 mm;L3c_Gleis|6003.026;L3c_Gleis|gerade_020_alt.008;7.2;0.1;0.2;3521.6;-1314.3;20.8
+Versatz 1.5-10 mm;L1 Gleis Berg oben|gerade_116_alt;L1 Gleis Berg oben|403920.039;7.3;0.4;0.1;3478.4;-298.5;535.1
+Versatz 1.5-10 mm;L1 Gleis|gerade_008_Prf.014;L1 Gleis|block R1250 3\U+00b0 Prf.002;7.7;0.3;0.2;-1291.7;1193.2;523.5
+Versatz 1.5-10 mm;L0 Gleis|6139.006;L0 Gleis|gerade_040_Prf.006;7.8;0.1;0.1;-1982.6;1165.1;527.2
+Versatz 1.5-10 mm;L1 Gleis|6101.046;L1 Gleis|gerade_008_Prf.004;7.8;0.1;0.2;3754.0;-381.5;388.1
+Versatz 1.5-10 mm;L0 Gleis|block R1100 2\U+fffd Prf.007;L0 Gleis|gerade_020_Prf.003;7.9;0.1;0.0;3099.0;-222.2;540.0
+Versatz 1.5-10 mm;L0 Gleis|block R1000 4\U+fffd Prf;L0 Gleis|6111.006;8.0;0.1;0.0;1466.4;-871.0;540.0
+Versatz 1.5-10 mm;L0 Gleis|block R1000 4\U+fffd Prf.005;L0 Gleis|6174.003;8.0;0.1;0.0;3083.0;-930.4;540.0
+Versatz 1.5-10 mm;L0 Gleis|block R1000 4\U+fffd Prf.005;L0 Gleis|6174.003;8.0;0.8;0.0;3083.0;-930.4;540.0
+Versatz 1.5-10 mm;L0 Gleis|block R647 03\U+fffd Prf;L0 Gleis|6101.146;8.0;0.4;0.0;-2339.6;-944.5;540.0
+Versatz 1.5-10 mm;L1 Gleis|block R1000 5\U+fffd Prf.001;L1 Gleis|block R1000 5\U+fffd Prf.004;8.0;0.4;0.0;569.0;314.5;481.0
+Versatz 1.5-10 mm;L0 Gleis|6178.002;L0 Gleis|block R1250 12\U+00b0 Prf;8.1;0.9;0.0;-2370.8;1224.5;533.0
+Versatz 1.5-10 mm;L1 Gleis|6079.002;L1 Gleis|block R1000 5\U+fffd Prf.002;8.1;0.8;0.5;254.4;-1131.4;430.5
+Versatz 1.5-10 mm;L0 Gleis|block R1000 5\U+fffd Prf;L0 Gleis|6102.001;8.2;0.2;0.0;3242.4;-78.9;540.0
+Versatz 1.5-10 mm;L0 Gleis|6103.036;L0 Gleis|block R1000 4\U+fffd Prf.013;8.2;0.1;0.0;552.7;220.4;590.0
+Versatz 1.5-10 mm;L0 Gleis Rampe rechts|gerade_170_Prf.003;L0 Gleis Rampe rechts|block R1500 4\U+00b0 Prf.002;8.4;0.2;0.2;2919.9;-1103.9;471.1
+Versatz 1.5-10 mm;L3c_Gleis|6033.012;L3c_Gleis|6001.412;8.5;0.1;0.5;-3009.6;-183.7;4.0
+Versatz 1.5-10 mm;L0 Gleis|6103.015;L0 Gleis|block R1100 1\U+00b0 Prf.007;8.8;0.7;0.0;-2551.1;41.1;525.0
+Versatz 1.5-10 mm;L0 Gleis|6127.018;L0 Gleis|6103.011;9.1;0.3;0.0;3908.5;444.3;540.0
+Versatz 1.5-10 mm;L0 Gleis|gerade_170_Prf.001;L0 Gleis|6133.034;9.3;0.4;0.0;-273.9;182.5;523.4
+Versatz 1.5-10 mm;L0 Gleis|block R1000 4\U+fffd Prf.009;L0 Gleis|6138.032;9.4;0.6;0.0;-797.9;20.8;525.0
+Versatz 1.5-10 mm;L0 Gleis|6138.048;L0 Gleis|block R1000 5\U+fffd Prf.017;9.5;0.5;0.0;-456.3;249.1;517.0
+Versatz 1.5-10 mm;L0 Gleis|block R647 03\U+fffd Prf.001;L0 Gleis|block R1100 1\U+00b0 Prf.006;9.6;0.3;0.0;-1500.6;326.3;525.0
+Versatz 1.5-10 mm;L0 Gleis|6171.010;L0 Gleis|block R1100 1\U+00b0 Prf.008;9.6;0.1;0.0;-1206.8;1017.2;514.0
+Versatz 1.5-10 mm;L0 Gleis|block R1100 1\U+00b0 Prf.003;L0 Gleis|gerade_032_Prf.006;9.6;0.4;0.0;-2444.0;92.3;525.0
+Versatz 1.5-10 mm;L0 Gleis|6101;L0 Gleis|gerade_032_Prf;9.7;0.0;0.0;1721.1;-881.5;540.0
+Versatz 1.5-10 mm;L3c_Gleis|block R1000 3.5\U+fffd alt.020;L3c_Gleis|gerade_020_alt.022;9.7;0.4;0.1;-1047.0;-849.7;11.5
+Versatz 1.5-10 mm;L0 Gleis|gerade_152_Prf;L0 Gleis|block R2000 2\U+00b0 Prf.008;9.9;0.0;0.0;-609.6;1140.4;515.0
+Versatz 1.5-10 mm;L0 Gleis|6175.009;L0 Gleis|6107.010;9.9;0.6;0.2;-190.5;553.0;515.6
+Versatz 1.5-10 mm;L0 Gleis|6175.009;L0 Gleis|6175.011;9.9;0.6;0.3;-263.7;820.4;515.0
+Versatz 1.5-10 mm;L0 Gleis|6175.009;L0 Gleis|6175.011;9.9;1.3;0.3;-263.7;820.4;515.0
+Versatz 1.5-10 mm;L0 Gleis|6178.001;L0 Gleis|block R788 6\U+fffd Prf.005;10.0;0.2;0.0;1838.5;-745.9;540.0
+Versatz 1.5-10 mm;L0 Gleis|6178.001;L0 Gleis|block R788 6\U+fffd Prf.005;10.0;0.2;0.0;1838.5;-745.9;540.0
+Versatz 1.5-10 mm;L0 Gleis|6172.005;L0 Gleis|6176.001;10.0;0.6;0.0;-2693.6;-1020.0;540.0
+Versatz 1.5-10 mm;L0 Gleis|6172.005;L0 Gleis|6176.001;10.0;0.9;0.0;-2693.6;-1020.0;540.0
+Versatz 1.5-10 mm;L0 Gleis|6127.031;L0 Gleis|6111.010;10.0;0.9;0.0;-3089.4;804.4;529.0
+Versatz 1.5-10 mm;L0 Gleis|6107.009;L0 Gleis|6033.001;10.0;0.8;0.0;-191.4;543.2;515.8
+Versatz 1.5-10 mm;L0 Gleis|6173.004;L0 Gleis|6101.039;10.0;0.5;0.0;-180.4;1158.1;601.0
+kein Anschluss (über 45 mm);L1 Gleis|241 cm.004;L1 Gleis|241 cm.003;48.0;180.0;0.0;-225.0;-1057.4;429.0
+kein Anschluss (über 45 mm);L1 Gleis|241 cm.003;L1 Gleis|241 cm.004;48.0;180.0;0.0;-225.0;-1009.4;429.0
+kein Anschluss (über 45 mm);L1 Gleis|241 cm.002;L1 Gleis|241 cm.003;48.0;180.0;0.0;-225.0;-961.4;429.0
+kein Anschluss (über 45 mm);L2 Gleis|282 cm.003;L2 Gleis|282 cm;48.0;180.0;0.0;3040.0;-1025.9;228.5
+kein Anschluss (über 45 mm);L2 Gleis|282 cm;L2 Gleis|282 cm.002;48.0;180.0;0.0;3040.0;-977.9;228.5
+kein Anschluss (über 45 mm);L2 Gleis|282 cm.002;L2 Gleis|282 cm;48.0;180.0;0.0;3040.0;-929.9;228.5
+kein Anschluss (über 45 mm);L2 Gleis|282 cm.005;L2 Gleis|282 cm.006;48.0;180.0;0.0;3040.0;-881.9;228.5
+kein Anschluss (über 45 mm);L2 Gleis|282 cm.006;L2 Gleis|282 cm.005;48.0;180.0;0.0;3040.0;-833.9;228.5
+kein Anschluss (über 45 mm);L2 Gleis|282 cm.004;L2 Gleis|276.5 cm;48.0;180.0;0.0;3040.0;-785.9;228.5
+kein Anschluss (über 45 mm);L3c_Gleis|block R415 7\U+fffd alt.003;L3c_Gleis|403922.096;51.5;173.1;0.0;-1136.8;259.3;4.5
+kein Anschluss (über 45 mm);L1 Gleis|6033.002;L1 Gleis|403930.001;54.3;172.4;0.7;677.1;-741.2;427.2
+kein Anschluss (über 45 mm);L0+ Gleis|6003.023;L0+ Gleis|403035.004;55.0;179.7;0.0;2471.8;984.9;864.0
+kein Anschluss (über 45 mm);L0+ Gleis|403930.012;L0+ Gleis|403930.014;57.9;179.7;0.0;2471.8;1061.6;864.0
+kein Anschluss (über 45 mm);L0+ Gleis|403930.014;L0+ Gleis|403930.012;57.9;179.7;0.0;2471.1;1119.5;864.0
+kein Anschluss (über 45 mm);L1 Gleis|6122.020;L0 Gleis|6122.024;65.1;42.0;4.8;-863.6;906.0;520.3
+kein Anschluss (über 45 mm);L3c_Gleis|6001.188;L3c_Gleis|6001.035;66.5;0.0;0.0;-1626.2;928.5;4.5
+kein Anschluss (über 45 mm);L3c_Gleis|6001.088;L3c_Gleis|6001.188;73.6;0.0;0.0;-1699.9;929.3;4.5
+kein Anschluss (über 45 mm);L3c_Gleis|403920.002;L3c_Gleis|403930.067;82.9;56.3;1.0;-527.3;-815.5;16.0
+kein Anschluss (über 45 mm);L1 Gleis|6122.026;L1 Gleis|6133.049;91.7;6.2;35.2;-1990.9;851.7;542.9
+kein Anschluss (über 45 mm);L1 Gleis|6127 u;L1 Gleis|6125 u.002;131.5;161.6;3.0;2793.0;-741.5;426.7

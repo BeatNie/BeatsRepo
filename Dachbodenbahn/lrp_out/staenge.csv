@@ -1,0 +1,329 @@
+﻿Strang;Ebene(n);Länge mm;Anzahl Linien;Von Knoten;Von Typ;Nach Knoten;Nach Typ;Erstes Stück;Letztes Stück;ausser Betrieb;Klasse(n)
+S001;L0 Gleis;100;1;K0002;Verzweigung;K0001;Verzweigung;6111.010;6111.010;0%;gr
+S002;L0 Gleis;10;1;K0002;Verzweigung;K0002;Verzweigung;6107.008;6107.008;0%;gr
+S003;L0 Gleis;1025;7;K0001;Verzweigung;K0342;Verzweigung;6172.009;gerade_032_Prf.006;0%;gr
+S004;L0 Gleis;2779;17;K0976;loses Ende;K0001;Verzweigung;block R1250 3\U+00b0 Prf.006;6172.009;0%;gr
+S005;L0 Gleis;950;4;K0002;Verzweigung;K0360;Verzweigung;6127.031;6178.002;0%;gr
+S006;L0+ Gleis;1280;8;K0009;Verzweigung;K0004;Verzweigung;403051.001;403920.016;0%;gr
+S007;L0+ Gleis;342;4;K0009;Verzweigung;K0106;Verzweigung;403051.001;403051.004;0%;gr
+S008;L0+ Gleis;725;4;K0296;Verzweigung;K0004;Verzweigung;6073.009;6074a.003;0%;gr
+S009;L0+ Gleis;470;3;K0004;Verzweigung;K0167;Gleisende (Prellbock);6074a.003;6025.029;0%;gr
+S010;L3b_Gleis, L3c_Gleis;10402;57;K1503;Verzweigung;K1359;loses Ende;6075a.007;403911.102;0%;gr
+S011;L0 Gleis;136;1;K0017;Verzweigung;K0015;Verzweigung;block R647 12\U+fffd Prf;block R647 12\U+fffd Prf;0%;gr
+S012;L3c_Gleis;4567;25;K0178;Verzweigung;K1019;loses Ende;6030.073;6001.451;0%;gr
+S013;L0 Gleis;20;1;K0017;Verzweigung;K0017;Verzweigung;gerade_020_Prf.012;gerade_020_Prf.012;0%;gr
+S014;L0 Gleis;29;1;K0017;Verzweigung;K0017;Verzweigung;block R1100 1\U+00b0 Prf.002;block R1100 1\U+00b0 Prf.002;0%;gr
+S015;L1 Gleis;403;3;K0052;Verzweigung;K0031;Verzweigung;6171.004;6103.005;0%;gr
+S016;L1 Gleis;55;1;K0031;Verzweigung;K0032;Verzweigung;6001.005;6001.005;0%;gr
+S017;L1 Gleis;2590;13;K0698;Verzweigung;K0032;Verzweigung;6030.024;6001.004;0%;gr
+S018;L1 Gleis;55;1;K0032;Verzweigung;K0031;Verzweigung;6003.006;6003.006;0%;gr
+S019;L0 Gleis;283;2;K0118;Verzweigung;K0017;Verzweigung;6177.004;6177.004;0%;gr
+S020;L0 Gleis;640;4;K0015;Verzweigung;K0286;Verzweigung;6176.005;6175.007;0%;gr
+S021;L0 Gleis;285;2;K0015;Verzweigung;K0144;Verzweigung;6176.005;6176.005;0%;gr
+S022;L1 Gleis;3135;17;K0051;Verzweigung;K1187;Verzweigung;6107.002;403921.013;0%;gr
+S023;L0 Gleis;6726;46;K0360;Verzweigung;K1526;Verzweigung;6178.002;block R1000 4\U+fffd Prf.013;0%;gr
+S024;L1 Gleis;286;4;K0089;Verzweigung;K0052;Verzweigung;block R788 6\U+fffd Prf.002;6103.001;0%;gr
+S025;L1 Gleis;518;4;K0052;Verzweigung;K0073;Verzweigung;6171.004;6072.001;0%;gr
+S026;L3c_Gleis;12817;65;K0708;loses Ende;K1184;Verzweigung;6001.086;403051.033;0%;gr
+S027;L1 Gleis;892;6;K0073;Verzweigung;K0347;Verzweigung;6072.001;6172.001;0%;gr
+S028;L1 Gleis, L2 Gleis;2404;16;K0697;Verzweigung;K0073;Verzweigung;6074a;403920.001;0%;gr
+S029;L3b_Gleis, L3c_Gleis;18517;114;K1503;Verzweigung;K1285;Verzweigung;6075a.007;6074a.019;0%;gr
+S030;L0 Gleis;1277;10;K0254;Verzweigung;K0286;Verzweigung;6174.007;6175.007;20%;gr
+S031;L0 Gleis, L0+ Gleis;6362;32;K1167;Verzweigung;K0009;Verzweigung;6173.004;6120.036;0%;gr
+S032;L1 Gleis;203;1;K0087;Verzweigung;K0124;Verzweigung;6167.002;6167.002;0%;gr
+S033;L1 Gleis;560;4;K0087;Verzweigung;K0259;Verzweigung;6122.013;6122.012;0%;gr
+S034;L1 Gleis;200;1;K0089;Verzweigung;K0087;Verzweigung;6167.002;6167.002;0%;gr
+S035;L1 Gleis;203;1;K0089;Verzweigung;K0051;Verzweigung;6167.002;6167.002;0%;gr
+S036;L0+ Gleis;781;6;K0106;Verzweigung;K0237;Gleisende (Prellbock);403051.004;6120.032;0%;gr
+S037;L0+ Gleis;1568;10;K0106;Verzweigung;K0296;Verzweigung;6001.015;6073.009;0%;gr
+S038;L0 Gleis;596;4;K0254;Verzweigung;K0017;Verzweigung;6174.007;6177.004;0%;gr
+S039;L0 Gleis;3998;30;K1167;Verzweigung;K0365;loses Ende;6102.032;6102.012;0%;gr
+S040;L1 Gleis;210;1;K0124;Verzweigung;K0051;Verzweigung;6167.002;6167.002;0%;gr
+S041;L1 Gleis, L2 Gleis;8756;51;K0697;Verzweigung;K0673;Verzweigung;6074a;6138.002;0%;gr
+S042;L0 Gleis;1399;10;K0297;Gleisende (Prellbock);K0355;Verzweigung;403922.001;6171.002;10%;gr
+S043;L0 Gleis;628;3;K0144;Verzweigung;K0372;Verzweigung;6176.001;6101.146;0%;gr
+S044;L0 Gleis;285;2;K0144;Verzweigung;K0238;Verzweigung;6176.001;6176.001;0%;gr
+S045;L0 Gleis, L1 Gleis;2324;18;K1010;loses Ende;K0118;Verzweigung;6101.034;6177;0%;gr
+S046;L1 Gleis;700;5;K0347;Verzweigung;K0124;Verzweigung;6172.001;6127.017;0%;gr
+S047;L3b_Gleis;6891;37;K1025;Verzweigung;K1365;loses Ende;gerade_050_alt.022;403920.136;0%;gr
+S048;L3c_Gleis;5526;29;K0603;loses Ende;K1209;Verzweigung;6001.188;6074a.018;0%;gr
+S049;L0 Gleis;2203;15;K0953;loses Ende;K0118;Verzweigung;block R1250 3\U+00b0 Prf.002;6177;0%;gr
+S050;L3c_Gleis;7952;44;K1184;Verzweigung;K0580;loses Ende;403051.033;6001.088;0%;gr
+S051;L0 Gleis;10;1;K0238;Verzweigung;K0238;Verzweigung;6107.002;6107.002;0%;gr
+S052;L0 Gleis;2822;19;K0238;Verzweigung;K1377;Verzweigung;6172.005;6172.007;0%;gr
+S053;L0 Gleis;2816;18;K0238;Verzweigung;K1377;Verzweigung;6172.005;6172.007;0%;gr
+S054;L3c_Gleis;4543;24;K0893;loses Ende;K0178;Verzweigung;403927.002;6075a.003;0%;gr
+S055;L3c_Gleis;4581;24;K0768;Verzweigung;K0178;Verzweigung;6073.034;6075a.003;0%;gr
+S056;L3c_Gleis;4542;27;K1176;Verzweigung;K0768;Verzweigung;403051.032;6004.014;0%;gr
+S057;L1 Gleis;333;2;K0324;Verzweigung;K0324;Verzweigung;241 cm.004;241 cm.004;0%;gr
+S058;L1 Gleis;333;2;K0325;Verzweigung;K0325;Verzweigung;241 cm.003;241 cm.003;0%;gr
+S059;L1 Gleis;333;2;K0326;Verzweigung;K0326;Verzweigung;241 cm.002;241 cm.002;0%;gr
+S060;L1 Gleis;167;1;K0259;Verzweigung;K0327;Verzweigung;241 cm;241 cm;0%;gr
+S061;L3c_Gleis;4454;25;K0817;Verzweigung;K1176;Verzweigung;403920.071;403051.032;0%;gr
+S062;L0 Gleis;5877;41;K0254;Verzweigung;K1260;Verzweigung;block R1000 4\U+fffd Prf.020;6101.039;0%;gr
+S063;L0+ Gleis;111;1;K0296;Verzweigung;K0338;Verzweigung;403921.050;403921.050;0%;gr
+S064;L1 Gleis;2244;1;K0324;Verzweigung;K1236;loses Ende;241 cm.004;241 cm.004;0%;gr
+S065;L1 Gleis;2244;1;K0325;Verzweigung;K1237;loses Ende;241 cm.003;241 cm.003;0%;gr
+S066;L1 Gleis;2244;1;K0326;Verzweigung;K1238;loses Ende;241 cm.002;241 cm.002;0%;gr
+S067;L1 Gleis;3138;8;K1421;loses Ende;K0327;Verzweigung;6173;241 cm;0%;gr
+S068;L1 Gleis;167;1;K0327;Verzweigung;K0259;Verzweigung;241 cm;241 cm;0%;gr
+S069;L0+ Gleis;167;1;K0338;Verzweigung;K0399;Verzweigung;282 cm.002;282 cm.002;0%;gr
+S070;L0 Gleis;1619;12;K0342;Verzweigung;K0959;Verzweigung;6172.006;block R1000 4\U+fffd Prf.009;0%;gr
+S071;L0 Gleis;203;1;K0342;Verzweigung;K0413;Verzweigung;6172.006;6172.006;0%;gr
+S072;L0 Gleis;29;1;K0342;Verzweigung;K0342;Verzweigung;block R1100 1\U+00b0 Prf.003;block R1100 1\U+00b0 Prf.003;0%;gr
+S073;L0 Gleis;10;1;K0360;Verzweigung;K0360;Verzweigung;6178.002;6178.002;0%;gr
+S074;L0 Gleis;3535;21;K0355;Verzweigung;K1646;Verzweigung;gerade_060_Prf.005;6103.005;0%;gr
+S075;L0 Gleis;200;1;K0355;Verzweigung;K0286;Verzweigung;6171.002;6171.002;0%;gr
+S076;L0 Gleis;8;1;K0360;Verzweigung;K0360;Verzweigung;gerade_008_Prf.011;gerade_008_Prf.011;0%;gr
+S077;L0 Gleis;8;1;K0372;Verzweigung;K0372;Verzweigung;gerade_008_Prf.012;gerade_008_Prf.012;0%;gr
+S078;L1 Gleis;3194;21;K0347;Verzweigung;K1527;Verzweigung;block R1250 3\U+00b0 Prf.007;block R1000 5\U+fffd Prf.004;0%;gr
+S079;L0 Gleis;3299;19;K0372;Verzweigung;K1609;Verzweigung;block R647 03\U+fffd Prf;6102.003;0%;gr
+S080;L0 Gleis;419;5;K0493;Verzweigung;K0354;loses Ende;6139.008;block R1250 3\U+00b0 Prf.008;0%;gr
+S081;L0+ Gleis;6333;33;K0399;Verzweigung;K2433;Verzweigung;282 cm.002;6026.006;0%;gr
+S082;L0+ Gleis;167;1;K0399;Verzweigung;K0338;Verzweigung;282 cm.002;282 cm.002;0%;gr
+S083;L0 Gleis;200;1;K0413;Verzweigung;K0475;Verzweigung;6173.001;6173.001;0%;gr
+S084;L0 Gleis;888;7;K0651;Verzweigung;K0360;Verzweigung;6179.002;block R1250 12\U+00b0 Prf;0%;gr
+S085;L0 Gleis;200;1;K0475;Verzweigung;K0531;Verzweigung;6171.012;6171.012;0%;gr
+S086;L0 Gleis;1967;18;K1192;Verzweigung;K0413;Verzweigung;gerade_032_Prf.007;6173.001;0%;gr
+S087;L0 Gleis;200;1;K0493;Verzweigung;K0550;Verzweigung;6172.001;6172.001;0%;gr
+S088;L0 Gleis;493;2;K0493;Verzweigung;K0651;Verzweigung;6172.001;6179.002;0%;gr
+S089;L1 Gleis;1199;9;K0929;loses Ende;K0491;loses Ende;6122.020;6122.026;33%;gr
+S090;L0 Gleis;346;3;K0531;Verzweigung;K0653;Verzweigung;6171.001;block R647 03\U+fffd Prf.001;33%;gr
+S091;L0 Gleis;803;8;K0737;Verzweigung;K0475;Verzweigung;6111.015;6171.012;0%;gr
+S092;L0 Gleis;966;7;K0839;Verzweigung;K0517;Gleisende (Prellbock);6175.010;6116.005;14%;gr
+S093;L0 Gleis;937;9;K0930;Verzweigung;K0550;Verzweigung;6172.003;6172.004;0%;gr
+S094;L0 Gleis, L1 Gleis;769;8;K0550;Verzweigung;K0823;loses Ende;6172.004;6138.052;0%;gr
+S095;L0 Gleis;397;3;K0669;loses Ende;K0531;Verzweigung;block R1250 3\U+00b0 Prf.005;6171.001;0%;gr
+S096;L0 Gleis;553;5;K0653;Verzweigung;K0839;Verzweigung;gerade_050_Prf.001;6175.010;0%;gr
+S097;L0 Gleis;29;1;K0653;Verzweigung;K0653;Verzweigung;block R1100 1\U+00b0 Prf.006;block R1100 1\U+00b0 Prf.006;0%;gr
+S098;L0 Gleis, L1 Gleis;3736;25;K1577;loses Ende;K0651;Verzweigung;6125.019;6179.002;0%;gr
+S099;L0 Gleis;88;1;K0660;loses Ende;K0683;Verzweigung;block R1250 3\U+00b0 Prf.004;block R1250 3\U+00b0 Prf.004;0%;gr
+S100;L0 Gleis;200;1;K0673;Verzweigung;K0743;Verzweigung;6171.010;6171.010;0%;gr
+S101;L0 Gleis;1222;11;K0683;Verzweigung;K1101;Gleisende (Prellbock);6174.011;6116.001;9%;gr
+S102;L0 Gleis;1254;10;K0683;Verzweigung;K1136;Gleisende (Prellbock);6174.011;6116.007;10%;gr
+S103;L2 Gleis;5419;36;K0698;Verzweigung;K0766;Verzweigung;6057;6075a;0%;gr
+S104;L2 Gleis;31;1;K0698;Verzweigung;K0713;Verzweigung;6057;6057;0%;gr
+S105;L3c_Gleis;630;3;K0702;loses Ende;K1020;loses Ende;6001.477;403920.585;0%;gr
+S106;L2 Gleis;278;5;K0713;Verzweigung;K0842;Verzweigung;6057;block R1000 1.5\U+fffd alt.005;0%;gr
+S107;L2 Gleis;215;2;K0713;Verzweigung;K0785;Verzweigung;6057;6004.004;0%;gr
+S108;L0 Gleis;1152;9;K0737;Verzweigung;K1161;Gleisende (Prellbock);6174.010;gerade_077_Prf.001;22%;gr
+S109;L0 Gleis;1150;7;K1150;Gleisende (Prellbock);K0737;Verzweigung;6116.006;6174.010;14%;gr
+S110;L0 Gleis;2413;20;K0743;Verzweigung;K0959;Verzweigung;6073.001;6138.032;0%;gr
+S111;L0 Gleis;368;2;K0930;Verzweigung;K0743;Verzweigung;6172.003;6073.001;0%;gr
+S112;L0 Gleis;661;6;K0673;Verzweigung;K0988;Verzweigung;6171.010;gerade_040_Prf.008;0%;gr
+S113;L2 Gleis;186;1;K0766;Verzweigung;K0697;Verzweigung;6075a.003;6075a.003;0%;gr
+S114;L3c_Gleis;493;5;K0817;Verzweigung;K0768;Verzweigung;6073.014;6073.034;0%;gr
+S115;L2 Gleis;4385;40;K0769;Verzweigung;K0785;Verzweigung;6073;6072;0%;gr
+S116;L2 Gleis;4163;29;K0769;Verzweigung;K0785;Verzweigung;6073;6072;0%;gr
+S117;L2 Gleis;189;1;K0769;Verzweigung;K0697;Verzweigung;6075a.003;6075a.003;0%;gr
+S118;L3c_Gleis;107;2;K0771;loses Ende;K0817;Verzweigung;block R415 7\U+fffd alt.003;403922.096;0%;gr
+S119;L2 Gleis;26;1;K0842;Verzweigung;K0842;Verzweigung;block R1000 1.5\U+fffd alt.003;block R1000 1.5\U+fffd alt.003;0%;gr
+S120;L2 Gleis;4788;28;K0842;Verzweigung;K0766;Verzweigung;gerade_093_alt;6075a;0%;gr
+S121;L0 Gleis;633;6;K0839;Verzweigung;K1055;Gleisende (Prellbock);6122.019;gerade_027_Prf.002;33%;gr
+S122;L1 Gleis;4670;25;K1029;loses Ende;K0812;loses Ende;6138.080;block R1250 3\U+00b0 Prf.010;0%;gr
+S123;L0 Gleis;1328;9;K0887;Gleisende (Prellbock);K1118;Verzweigung;6138.055;6175.011;11%;gr
+S124;L0 Gleis;573;5;K1132;Verzweigung;K0836;Gleisende (Prellbock);6138.048;6111.014;0%;gr
+S125;L0 Gleis;252;2;K0930;Verzweigung;K1064;Verzweigung;6111.011;gerade_152_Prf;0%;gr
+S126;L0 Gleis;1373;7;K0935;Gleisende (Prellbock);K0988;Verzweigung;6125.021;6175.001;14%;gr
+S127;L0 Gleis;1486;12;K0945;loses Ende;K1526;Verzweigung;block R1100 2\U+fffd Prf.022;6103.036;0%;gr
+S128;L0 Gleis;8;1;K0959;Verzweigung;K0959;Verzweigung;gerade_008_Prf.009;gerade_008_Prf.009;0%;gr
+S129;L0 Gleis;577;3;K0958;loses Ende;K1216;Verzweigung;6138.043;gerade_170_Prf.001;0%;gr
+S130;L1 Gleis;87;1;K0998;loses Ende;K1039;loses Ende;block R1250 3\U+00b0 Prf.005;block R1250 3\U+00b0 Prf.005;0%;gr
+S131;L0 Gleis;283;2;K1118;Verzweigung;K0988;Verzweigung;6175.001;6175.001;0%;gr
+S132;L3c_Gleis;273;3;K1013;loses Ende;K1144;Verzweigung;block R535 9\U+fffd alt;403050.001;0%;gr
+S133;L3b_Gleis;26;1;K1025;Verzweigung;K1025;Verzweigung;block R1000 1.5\U+fffd alt.120;block R1000 1.5\U+fffd alt.120;0%;gr
+S134;L3b_Gleis, L3c_Gleis;357;4;K1025;Verzweigung;K1209;Verzweigung;block R1000 1.5\U+fffd alt.121;6074a.018;0%;gr
+S135;L3c_Gleis;269;4;K1014;loses Ende;K1144;Verzweigung;block R647 06\U+fffd alt.004;403050.001;0%;gr
+S136;L0 Gleis;8;1;K1064;Verzweigung;K1064;Verzweigung;gerade_008_Prf.007;gerade_008_Prf.007;0%;gr
+S137;L0 Gleis;1385;9;K1216;Verzweigung;K1064;Verzweigung;6133.034;block R2000 2\U+00b0 Prf.008;0%;gr
+S138;L0 Gleis;20;1;K1132;Verzweigung;K1132;Verzweigung;gerade_020_Prf.015;gerade_020_Prf.015;0%;gr
+S139;L0 Gleis;658;4;K1132;Verzweigung;K1218;Verzweigung;block R1000 5\U+fffd Prf.017;6175.009;0%;gr
+S140;L3c_Gleis;2792;19;K1140;Gleisende (Prellbock);K1809;Verzweigung;403922.109;403051.004;0%;gr
+S141;L0 Gleis;283;2;K1218;Verzweigung;K1118;Verzweigung;6175.011;6175.011;0%;gr
+S142;L3c_Gleis;2899;18;K1810;Verzweigung;K1094;loses Ende;Roco 42313;403920.002;0%;gr
+S143;L0 Gleis;200;1;K1167;Verzweigung;K1260;Verzweigung;6173.004;6173.004;0%;gr
+S144;L3c_Gleis;675;5;K1403;Verzweigung;K1144;Verzweigung;Roco 42377.003;gerade_060_alt.001;0%;gr
+S145;L3c_Gleis;2740;20;K1809;Verzweigung;K1156;Gleisende (Prellbock);403051.004;403932.005;0%;gr
+S146;L0 Gleis;813;6;K1192;Verzweigung;K1186;Gleisende (Prellbock);6176.004;6127.047;0%;gr
+S147;L0 Gleis;279;2;K1192;Verzweigung;K1251;Verzweigung;6176.004;6033.001;0%;gr
+S148;L3c_Gleis;229;2;K1262;Verzweigung;K1176;Verzweigung;6074a.020;6004.039;0%;gr
+S149;L1 Gleis;364;4;K1187;Verzweigung;K1356;Verzweigung;403051 o.002;6079.003;0%;gr
+S150;L1 Gleis;1091;10;K1556;loses Ende;K1187;Verzweigung;6033.002;403051 o.002;0%;gr
+S151;L3c_Gleis;2655;15;K1189;Gleisende (Prellbock);K1808;Verzweigung;403922.016;403051.005;0%;gr
+S152;L0 Gleis;8;1;K1216;Verzweigung;K1216;Verzweigung;gerade_008_Prf.010;gerade_008_Prf.010;0%;gr
+S153;L0 Gleis;10;1;K1218;Verzweigung;K1218;Verzweigung;6107.007;6107.007;0%;gr
+S154;L0 Gleis;283;2;K1251;Verzweigung;K1218;Verzweigung;6175.009;6175.009;0%;gr
+S155;L0 Gleis;10;1;K1251;Verzweigung;K1251;Verzweigung;6107.010;6107.010;0%;gr
+S156;L0 Gleis;10;1;K1251;Verzweigung;K1251;Verzweigung;6107.009;6107.009;0%;gr
+S157;L0 Gleis;10;1;K1260;Verzweigung;K1260;Verzweigung;6107.005;6107.005;0%;gr
+S158;L3c_Gleis;186;1;K1262;Verzweigung;K1184;Verzweigung;6074a.020;6074a.020;0%;gr
+S159;L3c_Gleis;275;4;K1342;Verzweigung;K1262;Verzweigung;6073.024;gerade_050_alt.024;0%;gr
+S160;L3c_Gleis;189;1;K1285;Verzweigung;K1209;Verzweigung;6074a.019;6074a.019;0%;gr
+S161;L3c_Gleis;210;1;K1342;Verzweigung;K1403;Verzweigung;Roco 42377.003;Roco 42377.003;0%;gr
+S162;L3c_Gleis;165;1;K1342;Verzweigung;K1285;Verzweigung;6073.024;6073.024;0%;gr
+S163;L1 Gleis;204;1;K1356;Verzweigung;K1425;loses Ende;6079.002;6079.002;0%;gr
+S164;L0 Gleis;852;5;K1377;Verzweigung;K1611;Verzweigung;6101.145;6131.001;0%;gr
+S165;L3c_Gleis;732;5;K1594;Verzweigung;K1383;Gleisende (Prellbock);6072;6001.077;0%;gr
+S166;L3c_Gleis;2063;11;K1392;Gleisende (Prellbock);K1789;Verzweigung;403931.004;6073.004;0%;gr
+S167;L3c_Gleis;2042;16;K1789;Verzweigung;K1393;Gleisende (Prellbock);6073.004;403931.016;0%;gr
+S168;L0 Gleis;1296;10;K1396;Gleisende (Prellbock);K1688;Verzweigung;6103.009;403050;0%;gr
+S169;L3c_Gleis;733;6;K1594;Verzweigung;K1395;Gleisende (Prellbock);6072;403932.008;0%;gr
+S170;L0 Gleis;1272;8;K1400;Gleisende (Prellbock);K1688;Verzweigung;6102.009;403050;0%;gr
+S171;L3c_Gleis;30;1;K1403;Verzweigung;K1403;Verzweigung;Roco 42377.003;Roco 42377.003;0%;gr
+S172;L3c_Gleis;1957;12;K1391;Gleisende (Prellbock);K1767;Verzweigung;6004.008;403050.002;0%;gr
+S173;L3c_Gleis;1955;11;K1387;Gleisende (Prellbock);K1767;Verzweigung;6003.003;403050.002;0%;gr
+S174;L2 Gleis;333;2;K1468;Verzweigung;K1468;Verzweigung;282 cm.003;282 cm.003;0%;gr
+S175;L2 Gleis;333;2;K1469;Verzweigung;K1469;Verzweigung;282 cm;282 cm;0%;gr
+S176;L2 Gleis;333;2;K1470;Verzweigung;K1470;Verzweigung;282 cm.002;282 cm.002;0%;gr
+S177;L2 Gleis;333;2;K1471;Verzweigung;K1471;Verzweigung;282 cm.005;282 cm.005;0%;gr
+S178;L2 Gleis;333;2;K1472;Verzweigung;K1472;Verzweigung;282 cm.006;282 cm.006;0%;gr
+S179;L2 Gleis;333;2;K1474;Verzweigung;K1474;Verzweigung;282 cm.004;282 cm.004;0%;gr
+S180;L3c_Gleis;462;7;K1403;Verzweigung;K1559;Verzweigung;gerade_030_alt;Roco 42315.004;0%;gr
+S181;L1 Gleis;193;1;K1424;Verzweigung;K1356;Verzweigung;6079.002;6079.002;0%;gr
+S182;L1 Gleis;13;1;K1424;Verzweigung;K1424;Verzweigung;6079.002;6079.002;0%;gr
+S183;L1 Gleis;8;1;K1424;Verzweigung;K1424;Verzweigung;gerade_008_Prf.006;gerade_008_Prf.006;0%;gr
+S184;L1 Gleis;2489;15;K1424;Verzweigung;K1882;Verzweigung;block R1000 5\U+fffd Prf.002;gerade_027_Prf;0%;gr
+S185;L2 Gleis;333;2;K1491;Verzweigung;K1491;Verzweigung;276.5 cm;276.5 cm;0%;gr
+S186;L0 Gleis;279;3;K1405;Gleisende (Prellbock);K1508;Verzweigung;403925;6003.001;0%;gr
+S187;L0 Gleis;442;3;K1583;Verzweigung;K1462;Gleisende (Prellbock);6073;6003.004;0%;gr
+S188;L2 Gleis;2654;1;K1468;Verzweigung;K1995;loses Ende;282 cm.003;282 cm.003;0%;gr
+S189;L2 Gleis;2654;1;K1469;Verzweigung;K1996;loses Ende;282 cm;282 cm;0%;gr
+S190;L2 Gleis;2654;1;K1470;Verzweigung;K1997;loses Ende;282 cm.002;282 cm.002;0%;gr
+S191;L2 Gleis;2654;1;K1471;Verzweigung;K1998;loses Ende;282 cm.005;282 cm.005;0%;gr
+S192;L2 Gleis;2654;1;K1472;Verzweigung;K2000;loses Ende;282 cm.006;282 cm.006;0%;gr
+S193;L2 Gleis;2654;1;K1474;Verzweigung;K2001;loses Ende;282 cm.004;282 cm.004;0%;gr
+S194;L2 Gleis;3079;3;K1491;Verzweigung;K2200;Verzweigung;276.5 cm;6075a.001;0%;gr
+S195;L0 Gleis;328;4;K1583;Verzweigung;K1508;Verzweigung;6073;6073.002;0%;gr
+S196;L0 Gleis;961;5;K1508;Verzweigung;K1686;Verzweigung;6073.002;403051;0%;gr
+S197;L0 Gleis Rampe rechts;8853;56;K1492;loses Ende;K1815;Verzweigung;block R1000 5\U+fffd Prf.006;6138.050;0%;gr
+S198;L0 Gleis;8;1;K1526;Verzweigung;K1526;Verzweigung;gerade_008_Prf.024;gerade_008_Prf.024;0%;gr
+S199;L1 Gleis;8;1;K1527;Verzweigung;K1527;Verzweigung;gerade_008_Prf.002;gerade_008_Prf.002;0%;gr
+S200;L1 Gleis;223;2;K1527;Verzweigung;K1580;loses Ende;block R1000 5\U+fffd Prf.001;block R647 10.5\U+fffd Prf.001;0%;gr
+S201;L3c_Gleis;2375;15;K1559;Verzweigung;K1959;Verzweigung;403922.010;6074a.004;0%;gr
+S202;L3c_Gleis;229;1;K1559;Verzweigung;K1503;Verzweigung;Roco 42315.004;Roco 42315.004;0%;gr
+S203;L0 Gleis;647;6;K1583;Verzweigung;K1686;Verzweigung;6001.003;403051;0%;gr
+S204;L3c_Gleis;1452;9;K1594;Verzweigung;K1808;Verzweigung;403920.124;403051.005;0%;gr
+S205;L0 Gleis;203;1;K1611;Verzweigung;K1650;Verzweigung;6167;6167;0%;gr
+S206;L3c_Gleis;1216;8;K1810;Verzweigung;K1644;Gleisende (Prellbock);Roco 42313;403921.008;0%;gr
+S207;L0 Gleis;200;1;K1645;Verzweigung;K1611;Verzweigung;6167;6167;0%;gr
+S208;L0 Gleis;203;1;K1645;Verzweigung;K1609;Verzweigung;6167;6167;0%;gr
+S209;L0 Gleis;210;1;K1645;Verzweigung;K1677;Verzweigung;6166.001;6166.001;0%;gr
+S210;L0 Gleis;200;1;K1646;Verzweigung;K1676;Verzweigung;6166.001;6166.001;0%;gr
+S211;L0 Gleis;203;1;K1646;Verzweigung;K1677;Verzweigung;6166.001;6166.001;0%;gr
+S212;L0 Gleis;1245;8;K1650;Verzweigung;K1818;Verzweigung;6173.002;gerade_045_Prf.002;0%;gr
+S213;L0 Gleis;210;1;K1650;Verzweigung;K1609;Verzweigung;6167;6167;0%;gr
+S214;L0 Gleis;100;1;K1676;Verzweigung;K1687;Verzweigung;6111.006;6111.006;0%;gr
+S215;L0 Gleis;493;3;K1737;Verzweigung;K1677;Verzweigung;6178.001;6173;0%;gr
+S216;L0 Gleis;203;1;K1676;Verzweigung;K1645;Verzweigung;6166.001;6166.001;0%;gr
+S217;L0 Gleis;1350;9;K1650;Verzweigung;K1831;Verzweigung;6173.002;6102.006;0%;gr
+S218;L0 Gleis;392;2;K1686;Verzweigung;K1737;Verzweigung;6002.003;6178.001;0%;gr
+S219;L0 Gleis;8;1;K1687;Verzweigung;K1687;Verzweigung;gerade_008_Prf;gerade_008_Prf;0%;gr
+S220;L0 Gleis;951;7;K1688;Verzweigung;K1815;Verzweigung;6101.018;6171.004;0%;gr
+S221;L0 Gleis;4289;28;K1687;Verzweigung;K2499;Verzweigung;block R1000 4\U+fffd Prf;6174;0%;gr
+S222;L0 Gleis;4529;34;K1677;Verzweigung;K2499;Verzweigung;6173;6174;0%;gr
+S223;L0 Gleis;10;1;K1737;Verzweigung;K1737;Verzweigung;6178.001;6178.001;0%;gr
+S224;L0 Gleis;553;6;K1815;Verzweigung;K1737;Verzweigung;6171.004;block R788 6\U+fffd Prf.005;0%;gr
+S225;L3c_Gleis;314;4;K1807;Verzweigung;K1767;Verzweigung;403051.003;403931.017;0%;gr
+S226;L3c_Gleis;167;1;K1807;Verzweigung;K1789;Verzweigung;403051.003;403051.003;0%;gr
+S227;L3c_Gleis;164;2;K1828;Verzweigung;K1810;Verzweigung;6073.007;6073.007;0%;gr
+S228;L3c_Gleis;171;2;K1825;Verzweigung;K1807;Verzweigung;403051.002;403051.002;0%;gr
+S229;L0 Gleis;10;1;K1818;Verzweigung;K1818;Verzweigung;6179.001;6179.001;0%;gr
+S230;L0 Gleis;433;3;K1818;Verzweigung;K1914;Verzweigung;6179.001;gerade_140_Prf;0%;gr
+S231;L0 Gleis;390;2;K1818;Verzweigung;K1904;Verzweigung;6179.001;6111.003;0%;gr
+S232;L3c_Gleis;167;1;K1825;Verzweigung;K1808;Verzweigung;403051.002;403051.002;0%;gr
+S233;L3c_Gleis;20;1;K1825;Verzweigung;K1829;Verzweigung;Roco 42320;Roco 42320;0%;gr
+S234;L3c_Gleis;165;1;K1828;Verzweigung;K1809;Verzweigung;6073.007;6073.007;0%;gr
+S235;L3c_Gleis;20;1;K1828;Verzweigung;K1830;Verzweigung;Roco 42320;Roco 42320;0%;gr
+S236;L3c_Gleis;5333;30;K1959;Verzweigung;K2226;Verzweigung;Roco 42313.002;6072.003;0%;gr
+S237;L3c_Gleis;189;1;K1829;Verzweigung;K1861;Verzweigung;Roco 42320;Roco 42320;0%;gr
+S238;L3c_Gleis;188;1;K1830;Verzweigung;K1861;Verzweigung;Roco 42320;Roco 42320;0%;gr
+S239;L3c_Gleis;189;1;K1830;Verzweigung;K1860;Verzweigung;Roco 42320;Roco 42320;0%;gr
+S240;L0 Gleis;8;1;K1831;Verzweigung;K1831;Verzweigung;gerade_008_Prf.005;gerade_008_Prf.005;0%;gr
+S241;L0+ Gleis;393;4;K1822;loses Ende;K1921;Verzweigung;6003.023;403050.015;0%;gr
+S242;L3c_Gleis;5091;29;K2226;Verzweigung;K1959;Verzweigung;6003.020;Roco 42313.002;0%;gr
+S243;L2 Gleis, L3a_Gleis, L3b_Gleis;10756;58;K2364;Verzweigung;K2200;Verzweigung;6031.005;6075a.001;0%;gr
+S244;L0 Gleis;193;2;K1868;Gleisende (Prellbock);K1831;Verzweigung;6116;block R420 12\U+fffd Prf;0%;gr
+S245;L2 Gleis;2450;16;K2200;Verzweigung;K2149;Verzweigung;6030.001;block R1000 1.5\U+fffd alt.012;0%;gr
+S246;L3b_Gleis;4105;24;K2279;Verzweigung;K2207;Gleisende (Prellbock);403051.006;403931.015;0%;gr
+S247;L3c_Gleis;323;3;K1860;Verzweigung;K1959;Verzweigung;Roco 42320;6074a.004;0%;gr
+S248;L3c_Gleis;188;1;K1860;Verzweigung;K1829;Verzweigung;Roco 42320;Roco 42320;0%;gr
+S249;L0+ Gleis;602;4;K1824;loses Ende;K1990;Verzweigung;403930.014;403050.001;0%;gr
+S250;L0+ Gleis;413;4;K1921;Verzweigung;K1823;loses Ende;403050.015;403930.012;0%;gr
+S251;L3c_Gleis;20;1;K1861;Verzweigung;K1872;Verzweigung;Roco 42320;Roco 42320;0%;gr
+S252;L1 Gleis, L2 Gleis;8327;45;K2556;Verzweigung;K2215;Verzweigung;403920.006;403920;0%;gr
+S253;L3c_Gleis;3479;20;K1872;Verzweigung;K1872;Verzweigung;403051.012;403051.012;0%;gr
+S254;L3b_Gleis;3377;23;K2231;Gleisende (Prellbock);K2218;Verzweigung;403931.009;403050;0%;gr
+S255;L1 Gleis;19;1;K1882;Verzweigung;K1882;Verzweigung;block R1100 1\U+00b0 Prf;block R1100 1\U+00b0 Prf;0%;gr
+S256;L1 Gleis;1752;9;K1882;Verzweigung;K2548;Verzweigung;gerade_060_Prf;403920.040;0%;gr
+S257;L0 Gleis;803;5;K1893;Gleisende (Prellbock);K2124;Verzweigung;6138.001;6175.002;0%;gr
+S258;L1 Gleis;4529;30;K2548;Verzweigung;K1897;loses Ende;6072.004;6127 u;0%;gr
+S259;L1 Gleis, L2 Gleis;3998;24;K2437;Verzweigung;K2368;Verzweigung;6122.022;6101;4%;gr
+S260;L0 Gleis;270;2;K1904;Verzweigung;K2026;Verzweigung;6170;block R1000 4\U+fffd Prf.005;0%;gr
+S261;L0 Gleis;213;2;K1904;Verzweigung;K1987;Verzweigung;6170;6107.003;0%;gr
+S262;L0 Gleis;20;1;K1914;Verzweigung;K1914;Verzweigung;gerade_020_Prf.002;gerade_020_Prf.002;0%;gr
+S263;L0+ Gleis;167;1;K1921;Verzweigung;K1990;Verzweigung;403050.001;403050.001;0%;gr
+S264;L0 Gleis;2581;18;K1914;Verzweigung;K2499;Verzweigung;6138.020;block R1100 2\U+fffd Prf.002;0%;gr
+S265;L3b_Gleis;2429;12;K2153;Gleisende (Prellbock);K2218;Verzweigung;403930.026;403050;0%;gr
+S266;L2 Gleis;1594;9;K2368;Verzweigung;K1940;Gleisende (Prellbock);6074a.002;403930.002;0%;gr
+S267;L1 Gleis, L1 Gleis Berg oben;4715;37;K2249;Verzweigung;K2117;Verzweigung;6120.008;6174;0%;gr
+S268;L2 Gleis;1476;8;K2368;Verzweigung;K1984;Gleisende (Prellbock);6074a.002;403930.001;0%;gr
+S269;L0+ Gleis;281;3;K2161;Verzweigung;K1990;Verzweigung;403921.004;403932.023;0%;gr
+S270;L0 Gleis;786;6;K1987;Verzweigung;K2141;Verzweigung;6174.002;6102.008;0%;gr
+S271;L0 Gleis;640;4;K1987;Verzweigung;K2124;Verzweigung;6174.002;6175.002;0%;gr
+S272;L0 Gleis;1655;10;K2475;loses Ende;K2034;Verzweigung;block R647 06\U+fffd Prf.002;6175;0%;gr
+S273;L1 Gleis Berg oben;305;2;K2117;Verzweigung;K1948;Gleisende (Prellbock);6101.028;6116.001;0%;gr
+S274;L0 Gleis;336;2;K2036;loses Ende;K2034;Verzweigung;6122.003;6175;0%;gr
+S275;L0 Gleis;8;1;K2026;Verzweigung;K2026;Verzweigung;gerade_008_Prf.003;gerade_008_Prf.003;0%;gr
+S276;L0 Gleis;2205;14;K2353;Gleisende (Prellbock);K2026;Verzweigung;6116.002;6174.003;0%;gr
+S277;L0 Gleis;1310;8;K2026;Verzweigung;K2185;Verzweigung;6174.003;6072;0%;gr
+S278;L0+ Gleis;634;5;K2327;Verzweigung;K2013;Gleisende (Prellbock);403920.038;403932.019;100%;gr
+S279;L0 Gleis;644;7;K2034;Verzweigung;K2124;Verzweigung;6103.003;block R1000 4\U+fffd Prf.002;0%;gr
+S280;L0 Gleis;1274;7;K2125;Verzweigung;K2330;Gleisende (Prellbock);6102.001;6120.009;0%;gr
+S281;L0 Gleis;1169;7;K2447;Verzweigung;K2035;loses Ende;6127.018;block R647 09\U+fffd Prf;0%;gr
+S282;L1 Gleis;2731;16;K2210;Verzweigung;K2437;Verzweigung;6122 u.002;6162.002;12%;gr
+S283;L0 Gleis, L1 Gleis, L1 Gleis Berg oben;1363;11;K2185;Verzweigung;K2117;Verzweigung;6072;6174;0%;gr
+S284;L0 Gleis;155;2;K2125;Verzweigung;K2141;Verzweigung;block R1000 5\U+fffd Prf;block R647 06\U+fffd Prf;0%;gr
+S285;L0 Gleis;8;1;K2125;Verzweigung;K2125;Verzweigung;gerade_008_Prf.004;gerade_008_Prf.004;0%;gr
+S286;L0 Gleis;8;1;K2124;Verzweigung;K2124;Verzweigung;gerade_008_Prf.002;gerade_008_Prf.002;0%;gr
+S287;L0 Gleis;38;1;K2141;Verzweigung;K2141;Verzweigung;block R1100 2\U+fffd Prf.010;block R1100 2\U+fffd Prf.010;0%;gr
+S288;L0 Gleis;8;1;K2141;Verzweigung;K2141;Verzweigung;gerade_008_Prf.006;gerade_008_Prf.006;0%;gr
+S289;L2 Gleis;26;1;K2149;Verzweigung;K2149;Verzweigung;block R1000 1.5\U+fffd alt.013;block R1000 1.5\U+fffd alt.013;0%;gr
+S290;L2 Gleis;77;1;K2149;Verzweigung;K2215;Verzweigung;gerade_077_alt;gerade_077_alt;0%;gr
+S291;L0 Gleis;892;6;K2380;Gleisende (Prellbock);K2185;Verzweigung;6116.003;403932;0%;gr
+S292;L1 Gleis;112;1;K2210;Verzweigung;K2249;Verzweigung;6122 u.003;6122 u.003;0%;gr
+S293;L1 Gleis;112;1;K2210;Verzweigung;K2249;Verzweigung;6122 u.001;6122 u.001;0%;gr
+S294;L2 Gleis;26;1;K2215;Verzweigung;K2215;Verzweigung;block R1000 1.5\U+fffd alt.014;block R1000 1.5\U+fffd alt.014;0%;gr
+S295;L3c_Gleis;40;1;K2226;Verzweigung;K2226;Verzweigung;6072.003;6072.003;0%;gr
+S296;L3b_Gleis;171;2;K2279;Verzweigung;K2218;Verzweigung;403051.006;403051.006;0%;gr
+S297;L0+ Gleis;186;1;K2243;Verzweigung;K2161;Verzweigung;6075a.002;6075a.002;0%;gr
+S298;L0+ Gleis;776;5;K2243;Verzweigung;K2454;Gleisende (Prellbock);6073.015;6002.012;0%;gr
+S299;L0+ Gleis;706;8;K2243;Verzweigung;K2427;Gleisende (Prellbock);6073.015;403922.009;0%;gr
+S300;L0+ Gleis;244;2;K2267;Verzweigung;K2161;Verzweigung;6003.024;6075a.002;0%;gr
+S301;L0+ Gleis;731;3;K2568;Verzweigung;K2267;Verzweigung;403929.006;6073.003;0%;gr
+S302;L0+ Gleis;960;7;K2485;Verzweigung;K2267;Verzweigung;403050.016;6073.003;0%;gr
+S303;L0 Gleis;1650;11;K2476;loses Ende;K2265;Gleisende (Prellbock);block R1250 3\U+00b0 Prf;6127.015;0%;gr
+S304;L0+ Gleis;727;7;K2269;Gleisende (Prellbock);K2495;Verzweigung;gerade_032_Prf.005;403050.009;0%;gr
+S305;L0+ Gleis;801;7;K2274;Gleisende (Prellbock);K2496;Verzweigung;6120.012;403050.002;0%;gr
+S306;L0+ Gleis;217;1;K2327;Verzweigung;K2423;Verzweigung;6030.035;6030.035;0%;gr
+S307;L0+ Gleis;217;1;K2327;Verzweigung;K2423;Verzweigung;6030.003;6030.003;100%;gr
+S308;L0 Gleis;545;4;K2396;Verzweigung;K2325;Gleisende (Prellbock);6079;6160.004;0%;gr
+S309;L0 Gleis;1154;8;K2445;Verzweigung;K2318;Gleisende (Prellbock);6173.003;6003.005;0%;gr
+S310;L3b_Gleis;189;1;K2364;Verzweigung;K2277;loses Ende;6074a.008;6074a.008;0%;gr
+S311;L3b_Gleis;186;1;K2364;Verzweigung;K2279;Verzweigung;6074a.008;6074a.008;0%;gr
+S312;L0 Gleis;308;3;K2338;Gleisende (Prellbock);K2396;Verzweigung;6002.001;6079;0%;gr
+S313;L0 Gleis;669;4;K2445;Verzweigung;K2396;Verzweigung;6173.003;6122.005;0%;gr
+S314;L0+ Gleis;187;1;K2423;Verzweigung;K2520;Verzweigung;6025.032;6025.032;0%;gr
+S315;L0+ Gleis;187;1;K2423;Verzweigung;K2520;Verzweigung;6025.001;6025.001;100%;gr
+S316;L0+ Gleis;1341;8;K2433;Verzweigung;K2568;Verzweigung;6074a.002;403050.005;0%;gr
+S317;L0+ Gleis;446;3;K2433;Verzweigung;K2495;Verzweigung;6074a.002;403050.009;0%;gr
+S318;L1 Gleis;45;1;K2437;Verzweigung;K2437;Verzweigung;gerade_040_Prf.002;gerade_040_Prf.002;0%;gr
+S319;L0 Gleis;205;2;K2445;Verzweigung;K2447;Verzweigung;6102.011;6103.011;0%;gr
+S320;L0 Gleis;10;1;K2447;Verzweigung;K2447;Verzweigung;6107.004;6107.004;0%;gr
+S321;L1 Gleis;32;1;K2437;Verzweigung;K2437;Verzweigung;gerade_032_Prf;gerade_032_Prf;0%;gr
+S322;L0+ Gleis;370;3;K2496;Verzweigung;K2485;Verzweigung;6001;403922.005;0%;gr
+S323;L0+ Gleis;167;1;K2495;Verzweigung;K2496;Verzweigung;403050.002;403050.002;0%;gr
+S324;L0+ Gleis;342;4;K2485;Verzweigung;K2568;Verzweigung;403050.016;403050.005;0%;gr
+S325;L0+ Gleis;187;1;K2520;Verzweigung;K2574;Gleisende (Prellbock);6025.033;6025.033;100%;gr
+S326;L1 Gleis;221;2;K2548;Verzweigung;K2552;Verzweigung;6072.004;403922.002;0%;gr
+S327;L1 Gleis;222;1;K2552;Verzweigung;K2556;Verzweigung;403920.007;403920.007;0%;gr
+S328;L1 Gleis;222;1;K2552;Verzweigung;K2556;Verzweigung;403920.042;403920.042;0%;gr

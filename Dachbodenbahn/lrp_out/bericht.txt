@@ -1,0 +1,7 @@
+LRP Schritt 1  2026-12-21 06:44  Blender 5.0.1 (Mittellinien mit 4.3.34)
+Master: /tmp/pkg/Dachbodenbahn/17 Master.blend
+Gleisstücke: 2404 (doppelte entfernt: 56), Linien: 2642, davon ausser Betrieb: 28
+Prellbock-Objekte: 41
+Verbindungen: 2708, Knoten: 2579  {'Verzweigung': 164, 'Anschluss': 2297, 'Gleisende (Prellbock)': 48, 'Ebenenübergang': 17, 'loses Ende': 53}
+Stränge: 328
+Probleme: {'Collection mehrfach im Master verlinkt (Stücke nur einmal gezählt)': 1, 'Versatz 1.5-10 mm': 176, 'Flexgleis-Lücke (kollinear)': 29, 'Verdacht 10-45 mm (Richtung und Höhe passen)': 33, 'kein Anschluss (über 45 mm)': 20}
