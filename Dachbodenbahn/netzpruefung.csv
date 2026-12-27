@@ -1,83 +1,83 @@
 ﻿Art;Strang A;Strang B / nächster;Abstand / Länge (mm);X (mm);Y (mm);Z (mm)
-Lücke zwischen Enden;S001;S004;1.98;-3087.5;694.4;527.8
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S003;S072;0.09;-2434.4;92.5;525.0
-Lücke zwischen Enden;S004;S152;1.55;-273.9;182.5;523.4
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S006;S009;0.87;-3065.3;-555.2;714.0
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S013;S014;0.92;-3061.4;-467.9;541.0
-Lücke zwischen Enden;S014;S013;4.68;-3062.1;-483.2;541.0
+;;;;;;
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S003;S072;0.09;-2434.4;92.5;525
+;;;;;;
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S006;S009;0.87;-3065.3;-555.2;714
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S013;S014;0.92;-3061.4;-467.9;541
+;;;;;;
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S016;S018;0.81;-3059.9;327.5;430.6
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S016;S018;0.5;-3059.9;382.5;429.4
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S017;S104;1.47;-1334.1;1315.2;382.5
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S022;S163;0.92;-315.8;-1135.8;431.4
-Lücke zwischen Enden;S028;S027;3.17;-3009.5;441.6;429.5
-Lücke zwischen Enden;S033;S060;5.12;-2640.1;-913.4;429.0
-Lücke zwischen Enden;S037;S036;1.74;-2992.8;390.6;713.0
+;;;;;;
+;;;;;;
+;;;;;;
 offenes Ende (kein Prellbock, kein Nachbar);S054;S061;163.1;-899.5;124.9;4.5
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S056;S055;1.38;-1148.4;335.6;4.5
-offenes Ende (kein Prellbock, kein Nachbar);S057;S065;48.0;-225.0;-1057.4;429.0
-offenes Ende (kein Prellbock, kein Nachbar);S059;S065;48.0;-225.0;-961.4;429.0
-Lücke zwischen Enden;S061;S114;2.69;-1040.8;206.2;4.5
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S063;S037;1.35;-2539.8;-901.4;714.0
+offenes Ende (kein Prellbock, kein Nachbar);S057;S065;48;-225;-1057.4;429
+offenes Ende (kein Prellbock, kein Nachbar);S059;S065;48;-225;-961.4;429
+;;;;;;
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S063;S037;1.35;-2539.8;-901.4;714
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S063;S069;0.52;-2428.8;-899.5;714.6
-offenes Ende (kein Prellbock, kein Nachbar);S065;S057;48.0;-225.0;-1009.4;429.0
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S070;S128;1.05;-797.9;20.8;525.0
-Lücke zwischen Enden;S072;S003;9.63;-2444.0;92.3;525.0
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S074;S210;1.26;1158.4;-871.0;540.0
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S080;S031;1.0;-380.3;1151.1;602.0
+offenes Ende (kein Prellbock, kein Nachbar);S065;S057;48;-225;-1009.4;429
+;;;;;;
+;;;;;;
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S074;S210;1.26;1158.4;-871;540
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S080;S031;1;-380.3;1151.1;602
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S086;S146;1.04;-315.9;292.5;518.1
 offenes Ende (kein Prellbock, kein Nachbar);S089;S080;243.9;-1990.9;851.7;542.9
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S090;S097;0.08;-1500.6;326.3;525.0
-Lücke zwischen Enden;S097;S090;9.64;-1510.2;326.8;525.0
-Lücke zwischen Enden;S112;S131;4.98;-756.8;1016.8;514.0
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S090;S097;0.08;-1500.6;326.3;525
+;;;;;;
+Lücke zwischen Enden;S112;S131;4.98;-756.8;1016.8;514
 Lücke zwischen Enden;S114;S061;2.69;-1043.1;207.7;4.5
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S117;S115;0.6;-1147.7;1197.1;396.4
-Lücke zwischen Enden;S124;S139;9.47;-456.3;249.1;517.0
-Lücke zwischen Enden;S125;S136;1.88;-609.6;1140.4;515.0
-Lücke zwischen Enden;S128;S070;1.05;-796.8;20.9;525.0
-Lücke zwischen Enden;S136;S125;1.88;-607.7;1140.4;515.0
-offenes Ende (kein Prellbock, kein Nachbar);S138;S124;10.0;-464.3;243.1;517.0
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S138;S139;0.8;-448.4;255.1;517.0
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S139;S138;0.8;-448.4;254.3;517.0
+;;;;;;
+;;;;;;
+;;;;;;
+;;;;;;
+;;;;;;
+;;;;;;
+;;;;;;
 offenes Ende (kein Prellbock, kein Nachbar);S150;S195;183.1;677.1;-741.2;427.2
-Lücke zwischen Enden;S152;S004;1.55;-272.3;182.5;523.4
+;;;;;;
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S159;S148;1.46;-171.6;-1125.5;15.1
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S161;S159;0.58;14.0;-1327.2;16.0
-offenes Ende (kein Prellbock, kein Nachbar);S188;S189;48.0;3040.0;-1025.9;228.5
-offenes Ende (kein Prellbock, kein Nachbar);S189;S190;48.0;3040.0;-977.9;228.5
-offenes Ende (kein Prellbock, kein Nachbar);S190;S189;48.0;3040.0;-929.9;228.5
-offenes Ende (kein Prellbock, kein Nachbar);S191;S192;48.0;3040.0;-881.9;228.5
-offenes Ende (kein Prellbock, kein Nachbar);S192;S191;48.0;3040.0;-833.9;228.5
-offenes Ende (kein Prellbock, kein Nachbar);S193;S192;48.0;3040.0;-785.9;228.5
-offenes Ende (kein Prellbock, kein Nachbar);S197;S183;184.5;439.2;-1079.6;430.4
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S201;S202;0.58;685.6;-1351.9;16.0
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S214;S216;1.26;1358.4;-871.0;540.0
-Lücke zwischen Enden;S240;S244;3.09;2521.0;-985.1;540.0
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S161;S159;0.58;14;-1327.2;16
+;;;;;;
+;;;;;;
+;;;;;;
+;;;;;;
+;;;;;;
+;;;;;;
+;;;;;;
+;;;;;;
+;;;;;;
+;;;;;;
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S242;S295;0.53;3392.3;1185.9;83.5
-Lücke zwischen Enden;S244;S240;3.09;2517.9;-985.2;540.0
-offenes Ende (kein Prellbock, kein Nachbar);S258;S257;178.0;2793.0;-741.5;426.7
-Lücke zwischen Enden;S259;S321;1.67;3922.1;409.6;379.0
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S274;S320;0.92;3908.5;444.3;540.0
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S278;S307;1.41;3682.6;-849.8;860.0
-Lücke zwischen Enden;S279;S286;4.0;3243.2;-370.9;540.0
-Lücke zwischen Enden;S286;S279;4.0;3241.9;-367.1;540.0
-Lücke zwischen Enden;S287;S270;3.93;3282.9;-267.5;540.0
-Lücke zwischen Enden;S288;S287;4.07;3281.7;-263.6;540.0
+Lücke zwischen Enden;S244;S240;3.09;2517.9;-985.2;540
+offenes Ende (kein Prellbock, kein Nachbar);S258;S257;178;2793;-741.5;426.7
+Lücke zwischen Enden;S259;S321;1.67;3922.1;409.6;379
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S274;S320;0.92;3908.5;444.3;540
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S278;S307;1.41;3682.6;-849.8;860
+Lücke zwischen Enden;S279;S286;4;3243.2;-370.9;540
+Lücke zwischen Enden;S286;S279;4;3241.9;-367.1;540
+Lücke zwischen Enden;S287;S270;3.93;3282.9;-267.5;540
+Lücke zwischen Enden;S288;S287;4.07;3281.7;-263.6;540
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S290;S294;1.44;3387.2;1204.8;260.1
-Lücke zwischen Enden;S292;S293;1.7;3502.0;-358.9;423.1
+Lücke zwischen Enden;S292;S293;1.7;3502;-358.9;423.1
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S293;S282;0.67;3402.6;-409.6;422.4
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S294;S290;1.44;3385.8;1204.6;260.2
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S295;S242;0.53;3392.3;1185.9;84.0
-Lücke zwischen Enden;S306;S307;7.0;3684.1;-849.8;853.0
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S307;S278;1.41;3684.0;-849.8;860.0
-offenes Ende (kein Prellbock, kein Nachbar);S310;S246;33.5;3551.0;1215.6;84.0
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S313;S308;1.24;3839.7;-431.8;540.0
-Lücke zwischen Enden;S314;S315;7.0;4022.3;-663.5;857.0
-Lücke zwischen Enden;S318;S321;5.0;3913.8;382.3;379.0
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S320;S274;0.92;3908.4;445.2;540.0
-Lücke zwischen Enden;S321;S318;5.0;3912.3;377.5;379.0
-Lücke zwischen Enden;S321;S259;1.67;3922.2;408.0;379.0
-Lücke zwischen Enden;S322;S305;2.2;3996.4;-99.3;864.0
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S295;S242;0.53;3392.3;1185.9;84
+Lücke zwischen Enden;S306;S307;7;3684.1;-849.8;853
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S307;S278;1.41;3684;-849.8;860
+offenes Ende (kein Prellbock, kein Nachbar);S310;S246;33.5;3551;1215.6;84
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S313;S308;1.24;3839.7;-431.8;540
+Lücke zwischen Enden;S314;S315;7;4022.3;-663.5;857
+Lücke zwischen Enden;S318;S321;5;3913.8;382.3;379
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S320;S274;0.92;3908.4;445.2;540
+Lücke zwischen Enden;S321;S318;5;3912.3;377.5;379
+Lücke zwischen Enden;S321;S259;1.67;3922.2;408;379
+Lücke zwischen Enden;S322;S305;2.2;3996.4;-99.3;864
 Lücke zwischen Enden;S326;S328;3.21;4058.6;-318.6;371.6
-T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S327;S328;0.53;4058.6;-321.9;372.0
+T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S327;S328;0.53;4058.6;-321.9;372
 T-Anschluss auf Strangmitte (Endpunkt nicht getrennt);S328;S327;0.53;4058.6;-321.9;371.5
-überlappende Stränge;S292;S293;52 mm;3428.9;-400.0;423.1
+überlappende Stränge;S292;S293;52 mm;3428.9;-400;423.1
